@@ -4,54 +4,94 @@
    "co": "Jęczmień",
    "gdzie": "przy portalu „równiny”",
    "gotowe_do": {
-    "czas_s": 404731.7,
-    "dzien": 337,
-    "godzina": "06:38"
+    "czas_s": 410250.5,
+    "dzien": 341,
+    "godzina": "21:00"
    },
    "gotowe_od": {
-    "czas_s": 403771.7,
-    "dzien": 336,
-    "godzina": "11:26"
+    "czas_s": 405270.5,
+    "dzien": 337,
+    "godzina": "17:24"
    },
-   "ile_gotowe": 0,
-   "ile_razem": 249,
+   "ile_gotowe": 3,
+   "ile_razem": 214,
    "karta": "zniwiarz",
-   "komunikat": "Żniwiarz: Do zbioru przy portalu „równiny”: Jęczmień (249).\nPosadź z powrotem z plonu.",
+   "komunikat": "Żniwiarz: Do zbioru przy portalu „równiny”: Jęczmień (214).\nPosadź z powrotem z plonu.",
    "rodzaj": "uprawa",
    "stan": "w_toku"
   },
   {
-   "co": "Cebula, Nasiona cebuli",
+   "co": "Cebula, Marchew, Rzepa",
    "gdzie": "w bazie",
    "gotowe_do": {
-    "czas_s": 403471.7,
-    "dzien": 336,
-    "godzina": "05:26"
+    "czas_s": 408690.5,
+    "dzien": 340,
+    "godzina": "13:48"
    },
    "gotowe_od": {
-    "czas_s": 403471.7,
-    "dzien": 336,
-    "godzina": "05:26"
+    "czas_s": 407670.5,
+    "dzien": 339,
+    "godzina": "17:24"
    },
-   "ile_gotowe": 119,
-   "ile_razem": 119,
+   "ile_gotowe": 0,
+   "ile_razem": 182,
    "karta": "gospodarz",
-   "komunikat": "Gospodarz: Do zbioru w bazie: Cebula (99), Nasiona cebuli (20).\nPosadź z powrotem: Nasiona cebuli (w skrzyniach 321).",
+   "komunikat": "Gospodarz: Do zbioru w bazie: Cebula (79), Marchew (71), Rzepa (32).\nPosadź z powrotem: Nasiona cebuli (w skrzyniach 304). Posadź z powrotem: Nasiona marchwi (w skrzyniach 114). Posadź z powrotem: Nasiona rze…",
    "rodzaj": "uprawa",
-   "stan": "gotowe"
+   "stan": "w_toku"
+  },
+  {
+   "co": "Dla kuchni",
+   "gdzie": "kuchnia",
+   "gotowe_do": {
+    "czas_s": 405270.5,
+    "dzien": 337,
+    "godzina": "17:24"
+   },
+   "gotowe_od": {
+    "czas_s": 405270.5,
+    "dzien": 337,
+    "godzina": "17:24"
+   },
+   "ile_gotowe": 0,
+   "ile_razem": 1,
+   "karta": "gospodarz",
+   "komunikat": "Gospodarz: Kuchni brakuje: Plaster miodu 2 (Miód pitny mocnego uzdrowienia).",
+   "rodzaj": "braki",
+   "stan": "uwaga"
+  },
+  {
+   "co": "Kura",
+   "gdzie": "w bazie",
+   "gotowe_do": {
+    "czas_s": 405270.5,
+    "dzien": 337,
+    "godzina": "17:24"
+   },
+   "gotowe_od": {
+    "czas_s": 405270.5,
+    "dzien": 337,
+    "godzina": "17:24"
+   },
+   "ile_gotowe": 10,
+   "ile_razem": 10,
+   "karta": "gospodarz",
+   "komunikat": "Gospodarz: Kura w bazie: limit rozmnażania 10/10. Ubij kilka, żeby się dalej mnożyły.",
+   "rodzaj": "zwierzeta",
+   "stan": "uwaga"
   },
   {
    "co": "Głodne zwierzęta",
    "gdzie": "zagrody",
    "gotowe_do": {
-    "czas_s": 403471.7,
-    "dzien": 336,
-    "godzina": "05:26"
+    "czas_s": 405270.5,
+    "dzien": 337,
+    "godzina": "17:24"
    },
    "gotowe_od": {
-    "czas_s": 403471.7,
-    "dzien": 336,
-    "godzina": "05:26"
+    "czas_s": 405270.5,
+    "dzien": 337,
+    "godzina": "17:24"
    },
    "ile_gotowe": 2,
    "ile_razem": 1,
@@ -61,42 +101,22 @@
    "stan": "uwaga"
   },
   {
-   "co": "Do posadzenia",
-   "gdzie": "pola",
-   "gotowe_do": {
-    "czas_s": 403471.7,
-    "dzien": 336,
-    "godzina": "05:26"
-   },
-   "gotowe_od": {
-    "czas_s": 403471.7,
-    "dzien": 336,
-    "godzina": "05:26"
-   },
-   "ile_gotowe": 0,
-   "ile_razem": 2,
-   "karta": "gospodarz",
-   "komunikat": "Gospodarz: Do posadzenia: Marchew 31/60 (nic nie rośnie), Nasiona marchwi w skrzyniach: 185;\nRzepa 29/30 (nic nie rośnie), Nasiona rzepy w skrzyniach: 32.",
-   "rodzaj": "braki",
-   "stan": "uwaga"
-  },
-  {
    "co": "Surowce",
    "gdzie": "skrzynie",
    "gotowe_do": {
-    "czas_s": 403471.7,
-    "dzien": 336,
-    "godzina": "05:26"
+    "czas_s": 405270.5,
+    "dzien": 337,
+    "godzina": "17:24"
    },
    "gotowe_od": {
-    "czas_s": 403471.7,
-    "dzien": 336,
-    "godzina": "05:26"
+    "czas_s": 405270.5,
+    "dzien": 337,
+    "godzina": "17:24"
    },
    "ile_gotowe": 0,
    "ile_razem": 3,
    "karta": "gospodarz",
-   "komunikat": "Gospodarz: Surowce poniżej celu: Plaster miodu 13/60 (+8 w ulach), Jajko 1/60 (+1 w kurniku do zebrania), Mięso Lox'a 5/20.",
+   "komunikat": "Gospodarz: Surowce poniżej celu: Plaster miodu 8/60 (+18 w ulach), Jajko 1/60 (+4 w kurniku do zebrania), Mięso Lox'a 5/20.",
    "rodzaj": "braki",
    "stan": "uwaga"
   },
@@ -104,16 +124,16 @@
    "co": "Ptyś jotuni",
    "gdzie": "przy portalu „królowa”",
    "gotowe_do": {
-    "czas_s": 405631.7,
+    "czas_s": 405630.5,
     "dzien": 338,
-    "godzina": "00:38"
+    "godzina": "00:36"
    },
    "gotowe_od": {
-    "czas_s": 404611.7,
+    "czas_s": 405270.5,
     "dzien": 337,
-    "godzina": "04:14"
+    "godzina": "17:24"
    },
-   "ile_gotowe": 0,
+   "ile_gotowe": 151,
    "ile_razem": 220,
    "karta": "straznik",
    "komunikat": "Strażnik Grzybni: Do zbioru przy portalu „królowa”: Ptyś jotuni (220).\nPosadź z powrotem z plonu.",
@@ -124,14 +144,14 @@
    "co": "Galaretka królewska",
    "gdzie": "w kopalni przy portalu „mina”",
    "gotowe_do": {
-    "czas_s": 415771.7,
+    "czas_s": 415770.5,
     "dzien": 346,
-    "godzina": "11:26"
+    "godzina": "11:24"
    },
    "gotowe_od": {
-    "czas_s": 403471.7,
-    "dzien": 336,
-    "godzina": "05:26"
+    "czas_s": 405270.5,
+    "dzien": 337,
+    "godzina": "17:24"
    },
    "ile_gotowe": 3,
    "ile_razem": 9,
@@ -141,37 +161,17 @@
    "stan": "w_toku"
   },
   {
-   "co": "Zacier wina jęczmiennego: Ognioodporność",
-   "gdzie": "w bazie",
-   "gotowe_do": {
-    "czas_s": 404251.7,
-    "dzien": 336,
-    "godzina": "21:02"
-   },
-   "gotowe_od": {
-    "czas_s": 404251.7,
-    "dzien": 336,
-    "godzina": "21:02"
-   },
-   "ile_gotowe": 0,
-   "ile_razem": 1,
-   "karta": "kucharz",
-   "komunikat": "Kucharz: Kadzie w bazie gotowe (1): odbierz 6× Wino jęczmienne ognioodporności.",
-   "rodzaj": "kadz",
-   "stan": "w_toku"
-  },
-  {
    "co": "Brzeczka miodowa: Mniejszy Eitr",
    "gdzie": "w bazie",
    "gotowe_do": {
-    "czas_s": 404251.7,
-    "dzien": 336,
-    "godzina": "21:02"
+    "czas_s": 407610.5,
+    "dzien": 339,
+    "godzina": "16:12"
    },
    "gotowe_od": {
-    "czas_s": 404251.7,
-    "dzien": 336,
-    "godzina": "21:02"
+    "czas_s": 407610.5,
+    "dzien": 339,
+    "godzina": "16:12"
    },
    "ile_gotowe": 0,
    "ile_razem": 1,
@@ -181,62 +181,42 @@
    "stan": "w_toku"
   },
   {
-   "co": "Brzeczka miodowa: Mocne uzdrowienie",
+   "co": "Brzeczka miodowa: Ciągła kondycja",
    "gdzie": "w bazie",
    "gotowe_do": {
-    "czas_s": 404251.7,
-    "dzien": 336,
-    "godzina": "21:02"
+    "czas_s": 407610.5,
+    "dzien": 339,
+    "godzina": "16:12"
    },
    "gotowe_od": {
-    "czas_s": 404251.7,
-    "dzien": 336,
-    "godzina": "21:02"
+    "czas_s": 407610.5,
+    "dzien": 339,
+    "godzina": "16:12"
    },
    "ile_gotowe": 0,
-   "ile_razem": 1,
+   "ile_razem": 2,
    "karta": "kucharz",
-   "komunikat": "Kucharz: Kadzie w bazie gotowe (1): odbierz 6× Miód pitny mocnego uzdrowienia.",
+   "komunikat": "Kucharz: Kadzie w bazie gotowe (2): odbierz 12× Miód pitny ciągłej kondycji.",
    "rodzaj": "kadz",
    "stan": "w_toku"
   },
   {
-   "co": "Miód pitny mniejszego Eitru",
+   "co": "Miód pitny mocnego uzdrowienia",
    "gdzie": "skrzynie",
    "gotowe_do": {
-    "czas_s": 403471.7,
-    "dzien": 336,
-    "godzina": "05:26"
+    "czas_s": 405270.5,
+    "dzien": 337,
+    "godzina": "17:24"
    },
    "gotowe_od": {
-    "czas_s": 403471.7,
-    "dzien": 336,
-    "godzina": "05:26"
+    "czas_s": 405270.5,
+    "dzien": 337,
+    "godzina": "17:24"
    },
-   "ile_gotowe": 0,
-   "ile_razem": 12,
+   "ile_gotowe": 15,
+   "ile_razem": 18,
    "karta": "kucharz",
-   "komunikat": "Kucharz: Mało potionów: Miód pitny mniejszego Eitru 0/12 (+6 w kadziach i brzeczkach).\nNastaw 1 brzeczkę (= 6 szt.): weź Plaster miodu 10, Ptyś jotuni 2, Magikubek 5, Sok roślinny 5.",
-   "rodzaj": "braki",
-   "stan": "uwaga"
-  },
-  {
-   "co": "Miód pitny ciągłej kondycji",
-   "gdzie": "skrzynie",
-   "gotowe_do": {
-    "czas_s": 403471.7,
-    "dzien": 336,
-    "godzina": "05:26"
-   },
-   "gotowe_od": {
-    "czas_s": 403471.7,
-    "dzien": 336,
-    "godzina": "05:26"
-   },
-   "ile_gotowe": 4,
-   "ile_razem": 12,
-   "karta": "kucharz",
-   "komunikat": "Kucharz: Mało potionów: Miód pitny ciągłej kondycji 4/12.\nNastaw 2 brzeczki (= 12 szt.): weź Nordycka Malina 20, Ptyś jotuni 20, Sok roślinny 20.",
+   "komunikat": "Kucharz: Mało potionów: Miód pitny mocnego uzdrowienia 15/18.\nMiód pitny mocnego uzdrowienia: nie nastawisz, brakuje: Plaster miodu (jest 8, na 1 trzeba 10).",
    "rodzaj": "braki",
    "stan": "uwaga"
   },
@@ -264,28 +244,28 @@
    "co": "Surowce",
    "gdzie": "skrzynie",
    "gotowe_do": {
-    "czas_s": 403471.7,
-    "dzien": 336,
-    "godzina": "05:26"
+    "czas_s": 405270.5,
+    "dzien": 337,
+    "godzina": "17:24"
    },
    "gotowe_od": {
-    "czas_s": 403471.7,
-    "dzien": 336,
-    "godzina": "05:26"
+    "czas_s": 405270.5,
+    "dzien": 337,
+    "godzina": "17:24"
    },
    "ile_gotowe": 0,
-   "ile_razem": 1,
+   "ile_razem": 2,
    "karta": "lowca",
-   "komunikat": "Łowca Mgieł: Surowce poniżej celu: Sok roślinny 33/40.",
+   "komunikat": "Łowca Mgieł: Surowce poniżej celu: Rafinowany eitr 35/40, Sok roślinny 8/40.",
    "rodzaj": "braki",
    "stan": "uwaga"
   }
  ],
  "zapis": {
-  "czas_s": 403471.7,
-  "dzien": 336,
-  "godzina": "05:26",
-  "nr": 292,
-  "zapisano": "2026-12-21T18:54:58+01:00"
+  "czas_s": 405270.5,
+  "dzien": 337,
+  "godzina": "17:24",
+  "nr": 293,
+  "zapisano": "2026-12-21T19:24:58+01:00"
  }
 }
