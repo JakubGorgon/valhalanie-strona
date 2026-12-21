@@ -36,7 +36,7 @@
    "ile_gotowe": 0,
    "ile_razem": 182,
    "karta": "gospodarz",
-   "komunikat": "Gospodarz: Do zbioru w bazie: Cebula (79), Marchew (71), Rzepa (32).\nPosadź z powrotem: Nasiona cebuli (w skrzyniach 304). Posadź z powrotem: Nasiona marchwi (w skrzyniach 114). Posadź z powrotem: Nasiona rze…",
+   "komunikat": "Gospodarz: Do zbioru w bazie: Cebula (79), Marchew (71), Rzepa (32).\nPosadź z powrotem: Nasiona cebuli (w skrzyniach 304), Nasiona marchwi (114), Nasiona rzepy (0).",
    "rodzaj": "uprawa",
    "stan": "w_toku"
   },
@@ -216,7 +216,7 @@
    "ile_gotowe": 15,
    "ile_razem": 18,
    "karta": "kucharz",
-   "komunikat": "Kucharz: Mało potionów: Miód pitny mocnego uzdrowienia 15/18.\nMiód pitny mocnego uzdrowienia: nie nastawisz, brakuje: Plaster miodu (jest 8, na 1 trzeba 10).",
+   "komunikat": "Kucharz: Mało potionów: Miód pitny mocnego uzdrowienia 15/18.\nNastaw 1 brzeczkę (= 6 szt.): weź Zakrzep 4, Plaster miodu 10 (w skrzyniach 8, brakuje 2), Galaretka królewska 5.",
    "rodzaj": "braki",
    "stan": "uwaga"
   },
