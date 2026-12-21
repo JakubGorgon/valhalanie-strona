@@ -16,12 +16,12 @@
    "ile_gotowe": 0,
    "ile_razem": 249,
    "karta": "zniwiarz",
-   "komunikat": "Żniwiarz: Do zbioru: Jęczmień (249) przy portalu „równiny”. Posadź z powrotem z plonu.",
+   "komunikat": "Żniwiarz: Do zbioru przy portalu „równiny”: Jęczmień (249).\nPosadź z powrotem z plonu.",
    "rodzaj": "uprawa",
    "stan": "w_toku"
   },
   {
-   "co": "Cebula",
+   "co": "Cebula, Nasiona cebuli",
    "gdzie": "w bazie",
    "gotowe_do": {
     "czas_s": 403172.1,
@@ -34,29 +34,9 @@
     "godzina": "23:26"
    },
    "ile_gotowe": 1,
-   "ile_razem": 101,
+   "ile_razem": 125,
    "karta": "gospodarz",
-   "komunikat": "Gospodarz: Do zbioru: Cebula (101) w bazie. Posadź z powrotem: Nasiona cebuli (w skrzyniach 321).",
-   "rodzaj": "uprawa",
-   "stan": "w_toku"
-  },
-  {
-   "co": "Nasiona cebuli",
-   "gdzie": "w bazie",
-   "gotowe_do": {
-    "czas_s": 403112.1,
-    "dzien": 335,
-    "godzina": "22:14"
-   },
-   "gotowe_od": {
-    "czas_s": 402212.1,
-    "dzien": 335,
-    "godzina": "04:14"
-   },
-   "ile_gotowe": 0,
-   "ile_razem": 24,
-   "karta": "gospodarz",
-   "komunikat": "Gospodarz: Do zbioru: Nasiona cebuli (24) w bazie.",
+   "komunikat": "Gospodarz: Do zbioru w bazie: Cebula (101), Nasiona cebuli (24).\nPosadź z powrotem: Nasiona cebuli (w skrzyniach 321).",
    "rodzaj": "uprawa",
    "stan": "w_toku"
   },
@@ -136,7 +116,7 @@
    "ile_gotowe": 0,
    "ile_razem": 220,
    "karta": "straznik",
-   "komunikat": "Strażnik Grzybni: Do zbioru: Ptyś jotuni (220) przy portalu „królowa”. Posadź z powrotem z plonu.",
+   "komunikat": "Strażnik Grzybni: Do zbioru przy portalu „królowa”: Ptyś jotuni (220).\nPosadź z powrotem z plonu.",
    "rodzaj": "uprawa",
    "stan": "w_toku"
   },
