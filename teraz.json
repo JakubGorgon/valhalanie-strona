@@ -1,0 +1,271 @@
+{
+ "pozycje": [
+  {
+   "co": "Jęczmień",
+   "gdzie": "przy portalu „równiny”",
+   "gotowe_do": {
+    "czas_s": 404745.6,
+    "dzien": 337,
+    "godzina": "06:54"
+   },
+   "gotowe_od": {
+    "czas_s": 403725.6,
+    "dzien": 336,
+    "godzina": "10:30"
+   },
+   "ile_gotowe": 0,
+   "ile_razem": 249,
+   "karta": "zniwiarz",
+   "komunikat": "Żniwiarz: Do zbioru: Jęczmień (249) przy portalu „równiny”. Posadź z powrotem z plonu.",
+   "rodzaj": "uprawa",
+   "stan": "w_toku"
+  },
+  {
+   "co": "Cebula",
+   "gdzie": "w bazie",
+   "gotowe_do": {
+    "czas_s": 403185.6,
+    "dzien": 335,
+    "godzina": "23:42"
+   },
+   "gotowe_od": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "ile_gotowe": 1,
+   "ile_razem": 101,
+   "karta": "gospodarz",
+   "komunikat": "Gospodarz: Do zbioru: Cebula (101) w bazie. Posadź z powrotem: Nasiona cebuli (w skrzyniach 321).",
+   "rodzaj": "uprawa",
+   "stan": "w_toku"
+  },
+  {
+   "co": "Nasiona cebuli",
+   "gdzie": "w bazie",
+   "gotowe_do": {
+    "czas_s": 403125.6,
+    "dzien": 335,
+    "godzina": "22:30"
+   },
+   "gotowe_od": {
+    "czas_s": 402165.6,
+    "dzien": 335,
+    "godzina": "03:18"
+   },
+   "ile_gotowe": 0,
+   "ile_razem": 24,
+   "karta": "gospodarz",
+   "komunikat": "Gospodarz: Do zbioru: Nasiona cebuli (24) w bazie.",
+   "rodzaj": "uprawa",
+   "stan": "w_toku"
+  },
+  {
+   "co": "Głodne zwierzęta",
+   "gdzie": "zagrody",
+   "gotowe_do": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "gotowe_od": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "ile_gotowe": 4,
+   "ile_razem": 2,
+   "karta": "gospodarz",
+   "komunikat": "Gospodarz: Głodne zwierzęta, dorzuć karmy do zagród: Kura 2/2 w bazie; Lox 2/2 przy portalu „wieza”.",
+   "rodzaj": "zwierzeta",
+   "stan": "uwaga"
+  },
+  {
+   "co": "Do posadzenia",
+   "gdzie": "pola",
+   "gotowe_do": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "gotowe_od": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "ile_gotowe": 0,
+   "ile_razem": 1,
+   "karta": "gospodarz",
+   "komunikat": "Gospodarz: Do posadzenia: Rzepa 29/30 (nic nie rośnie), Nasiona rzepy w skrzyniach: 32.",
+   "rodzaj": "braki",
+   "stan": "uwaga"
+  },
+  {
+   "co": "Surowce",
+   "gdzie": "skrzynie",
+   "gotowe_do": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "gotowe_od": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "ile_gotowe": 0,
+   "ile_razem": 3,
+   "karta": "gospodarz",
+   "komunikat": "Gospodarz: Surowce poniżej celu: Plaster miodu 17/60 (+9 w ulach), Jajko 4/60 (+2 w kurniku do zebrania), Mięso Lox'a 0/20.",
+   "rodzaj": "braki",
+   "stan": "uwaga"
+  },
+  {
+   "co": "Ptyś jotuni",
+   "gdzie": "przy portalu „królowa”",
+   "gotowe_do": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "gotowe_od": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "ile_gotowe": 207,
+   "ile_razem": 207,
+   "karta": "straznik",
+   "komunikat": "Strażnik Grzybni: Do zbioru: Ptyś jotuni (207) przy portalu „królowa”. Posadź z powrotem z plonu.",
+   "rodzaj": "uprawa",
+   "stan": "gotowe"
+  },
+  {
+   "co": "Brzeczka miodowa: Lekki krok",
+   "gdzie": "w bazie",
+   "gotowe_do": {
+    "czas_s": 401265.6,
+    "dzien": 334,
+    "godzina": "09:18"
+   },
+   "gotowe_od": {
+    "czas_s": 400545.6,
+    "dzien": 333,
+    "godzina": "18:54"
+   },
+   "ile_gotowe": 0,
+   "ile_razem": 3,
+   "karta": "kucharz",
+   "komunikat": "Kucharz: Kadzie w bazie gotowe (3): odbierz 18× Miód pitny lekkiego kroku.",
+   "rodzaj": "kadz",
+   "stan": "w_toku"
+  },
+  {
+   "co": "Piknikowe ciasta z Równin / Grzybowa selekcja z Krainy Mgieł / Dar żeglarza / Sycący gulasz górskiego drwala",
+   "gdzie": "skrzynie",
+   "gotowe_do": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "gotowe_od": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "ile_gotowe": 0,
+   "ile_razem": 2,
+   "karta": "kucharz",
+   "komunikat": "Kucharz: Mało jedzenia na HP: Piknikowe ciasta z Równin 0, Grzybowa selekcja z Krainy Mgieł 0, Dar żeglarza 0,\nSycący gulasz górskiego drwala 0 (razem 0/2).\nUgotuj 2× Piknikowe ciasta z Równin: weź Bochen chleba 6, Nordycka Malina 10, Pasztecik z Lox'a 4, Selekcja zielarza z Krain Traw 2.",
+   "rodzaj": "braki",
+   "stan": "uwaga"
+  },
+  {
+   "co": "Zając na mglisto",
+   "gdzie": "skrzynie",
+   "gotowe_do": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "gotowe_od": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "ile_gotowe": 16,
+   "ile_razem": 20,
+   "karta": "kucharz",
+   "komunikat": "Kucharz: Mało jedzenia na HP: Zając na mglisto 16/20.\nUgotuj 4× Zając na mglisto: weź Marchew 8, Mięso zająca 4, Ptyś jotuni 12.",
+   "rodzaj": "braki",
+   "stan": "uwaga"
+  },
+  {
+   "co": "Miód pitny mocnego uzdrowienia",
+   "gdzie": "skrzynie",
+   "gotowe_do": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "gotowe_od": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "ile_gotowe": 17,
+   "ile_razem": 18,
+   "karta": "kucharz",
+   "komunikat": "Kucharz: Mało potionów: Miód pitny mocnego uzdrowienia 17/18.\nNastaw 1 brzeczkę (= 6 szt.): weź Zakrzep 4, Plaster miodu 10, Galaretka królewska 5.",
+   "rodzaj": "braki",
+   "stan": "uwaga"
+  },
+  {
+   "co": "Miód pitny ciągłej kondycji",
+   "gdzie": "skrzynie",
+   "gotowe_do": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "gotowe_od": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "ile_gotowe": 6,
+   "ile_razem": 12,
+   "karta": "kucharz",
+   "komunikat": "Kucharz: Mało potionów: Miód pitny ciągłej kondycji 6/12.\nNastaw 1 brzeczkę (= 6 szt.): weź Nordycka Malina 10, Ptyś jotuni 10, Sok roślinny 10.",
+   "rodzaj": "braki",
+   "stan": "uwaga"
+  },
+  {
+   "co": "Surowce",
+   "gdzie": "skrzynie",
+   "gotowe_do": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "gotowe_od": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "ile_gotowe": 0,
+   "ile_razem": 2,
+   "karta": "lowca",
+   "komunikat": "Łowca Mgieł: Surowce poniżej celu: Rafinowany eitr 0/40, Sok roślinny 17/40.",
+   "rodzaj": "braki",
+   "stan": "uwaga"
+  }
+ ],
+ "zapis": {
+  "czas_s": 400185.6,
+  "dzien": 333,
+  "godzina": "11:42",
+  "nr": 290,
+  "zapisano": "2026-12-16T21:13:47+01:00"
+ }
+}

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wyprawy 16 grudnia</title>
+<meta name="claude:search" content="Karta wyprawy na sesję gry Valheim w środę 16 grudnia: jak działamy na wyprawie, trasa po ostatni fragment pieczęciołamacza i czaszki olbrzymów, co zostało przy portalach, następne Mgły i zasady przenoszenia portali.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0e1719;--bg2:#142226;--card:#eeebe3;--cink:#1b2224;--muted:#5d6a6c;--ice:#86c9d6;--ember:#d2553a;--line:#c9c3b6;--ink:#e9ede9}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+header{background:radial-gradient(120% 140% at 85% 0%,#1f3a40 0%,var(--bg) 60%);border-bottom:1px solid #22363a}
+.sub{color:#b8c6c4;margin:.6em 0 0;max-width:62ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;color:#cfd9d7;font-size:15px}
+.meta b{color:var(--ice);font-weight:600}
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin-top:28px}
+.role{display:block;text-decoration:none;color:var(--ink);background:var(--bg2);border:1px solid #24393e;border-radius:10px;padding:16px 16px 18px;position:relative;overflow:hidden}
+.role:hover,.role:focus-visible{border-color:var(--ice);outline:none}
+.role .rune{font-size:64px;line-height:1;color:var(--ice);opacity:.9;font-family:serif}
+.role h3{font-size:19px;margin:8px 0 6px}
+.role p{margin:0;color:#b8c6c4;font-size:15px}
+.role .t{margin-top:10px;font-size:14px;color:var(--ice)}
+.role.opt{border-style:dashed}
+.extra{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;margin-top:22px}
+.extra div{border-left:3px solid var(--ember);padding:4px 0 4px 14px;color:#d6dfdd}
+.extra b{color:#fff}
+.note{font-size:14px;color:#94a6a4;margin-top:20px}
+.cards{display:grid;gap:28px}
+.card{background:var(--card);color:var(--cink);border-radius:12px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:0 28px;scroll-margin-top:16px}
+.card>*:not(.big){grid-column:1}
+.card .big{grid-column:2;grid-row:1/span 6;font-size:150px;line-height:.85;color:#d7d1c4;text-align:right;font-family:serif;user-select:none}
+.card h2{font-size:clamp(26px,3.4vw,38px);font-weight:800}
+.card .flav{font-style:italic;color:var(--muted);margin:6px 0 10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{background:#dcd6c9;border-radius:99px;padding:2px 10px;font-size:14px}
+.tags .warn{background:#f3d3c9;color:#7a2511}
+.take{margin:16px 0 4px;font-size:15.5px}
+.take b{color:var(--ember)}
+ol{margin:10px 0 0;padding:0;list-style:none;counter-reset:s}
+ol li{counter-increment:s;position:relative;padding:9px 0 9px 44px;border-top:1px solid var(--line)}
+ol li::before{content:counter(s);position:absolute;left:0;top:8px;width:30px;height:30px;border-radius:50%;background:var(--cink);color:var(--card);font:700 15px/30px "Source Sans 3",sans-serif;text-align:center}
+ol li.sec{padding-left:0;counter-increment:none;font-family:Cinzel,serif;font-weight:800;font-size:15px;color:var(--muted);border-top:0;padding-top:14px}
+ol li.sec::before{display:none}
+.start{margin:4px 0;font-size:15.5px}.start b{color:var(--ember)}
+.next{margin-top:16px;border:2px solid var(--ember);background:#f6e2da;border-radius:8px;padding:12px 16px;font-size:16px}.next b{color:#7a2511}
+.res{margin-top:14px;background:var(--cink);color:var(--card);border-radius:8px;padding:12px 16px;font-size:15.5px}
+.res b{color:var(--ice)}
+.scroll{overflow-x:auto}.card table{border-collapse:collapse;width:100%;font-size:15px;margin-top:6px}.card th,.card td{text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid var(--line);vertical-align:top}.card th{font-size:14px;color:var(--muted)}
+.card ul{margin:6px 0 0;padding-left:20px}
+.card .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:4px 26px}
+.card h4{font-family:Cinzel,serif;font-size:16px;margin:16px 0 2px}
+.hp{display:grid;gap:6px;margin-top:8px}
+.hp div{display:grid;grid-template-columns:8.5em 1fr;gap:10px;align-items:center;font-size:15px}
+.bar{height:12px;border-radius:6px;background:#d2ccbf;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ember)}
+footer{color:#8fa19f;font-size:14px}
+.decyzja{margin:22px 0 4px;border:2px solid var(--ember);background:rgba(210,85,58,.12);border-radius:10px;padding:14px 18px;color:#e9ede9;font-size:16.5px;line-height:1.5}.decyzja b{color:#f0a48f}
+@media(max-width:640px){.card{grid-template-columns:minmax(0,1fr)}.card .big{display:none}}
+@media print{body{background:#fff}header,footer,#tablica{display:none}.card{break-after:page;border-radius:0}}
+.zegar{margin:18px 0 0;padding:12px 16px;border:1px solid var(--ice);border-radius:12px;display:grid;gap:4px}.zegar h4{margin:0 0 4px;color:var(--ice)}.zegar span b{color:var(--ice)}.zeg{margin:10px 0;padding:8px 12px;border-left:3px solid var(--ice)}.zeg b{color:var(--ice)}
+.plan{margin:.6em 0 0;padding-left:1.3em;color:#cfd9d7;max-width:70ch}.plan li{margin:2px 0}.plan b{color:#fff}
+.obchod{margin:10px 0 0;padding:10px 14px;border-left:3px solid var(--ice);background:#e3eef0;border-radius:0 8px 8px 0;font-size:15.5px}.obchod b{color:#1d5664}
+
+#teraz{padding-block:clamp(22px,3vw,40px);padding-inline:max(5vw,16px);background:#0b1315;border-bottom:1px solid #22363b}
+#teraz h2{font-family:Cinzel,serif;font-size:clamp(24px,3vw,34px);margin:0;color:#fff}
+#teraz .stan{color:#9fb3b1;margin:4px 0 16px;font-size:15px}
+#teraz .stan b{color:var(--ice)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:14px}
+.tk{background:#142226;border:1px solid #22363b;border-radius:12px;padding:12px 14px}
+.tk h3{font-family:Cinzel,serif;font-size:17px;margin:0 0 8px;color:#fff;display:flex;gap:8px;align-items:center}
+.tk h3 span{color:var(--ice)}
+.tp{display:grid;grid-template-columns:5.6em 1fr;gap:10px;padding:7px 0;border-top:1px solid #22363b;font-size:15.5px;line-height:1.4}
+.tp:first-of-type{border-top:0}
+.tp .b{font-size:13px;font-weight:700;border-radius:6px;padding:3px 6px;text-align:center;align-self:start}
+.b.gotowe{background:#2f7d4f;color:#fff}.b.uwaga{background:var(--ember);color:#fff}.b.czeka{background:#26444b;color:#cfe7ec}
+.tp .t div+div{color:#b9c7c5}
+.pusto{color:#9fb3b1}
+/* czat: boczny panel po prawej (szeroki ekran), szuflada z przyciskiem (wąski ekran albo zwinięty) */
+#czat{position:fixed;top:0;right:0;bottom:0;width:min(380px,100vw);z-index:50;display:flex;flex-direction:column;
+  background:#0b1416;border-left:1px solid #22363b;box-shadow:-8px 0 24px rgba(0,0,0,.35);transform:translateX(100%);transition:transform .2s}
+body.czat-otwarty #czat{transform:none}
+#czat header{display:flex;align-items:center;gap:10px;padding:14px 16px 6px}
+#czat h2{font-family:Cinzel,serif;font-size:22px;margin:0;color:#fff;flex:1}
+#czat header button{background:none;border:1px solid #2c4a51;color:#cfe7ec;border-radius:8px;font-size:18px;line-height:1;padding:5px 9px;cursor:pointer}
+#czat .pod{color:#9fb3b1;font-size:13.5px;margin:0;padding:0 16px 10px;border-bottom:1px solid #22363b}
+#czat .pod b{color:var(--ice)}
+#czat-lista{flex:1;overflow-y:auto;padding:10px 12px 16px;display:flex;flex-direction:column;gap:8px;overscroll-behavior:contain}
+.m{border-radius:10px;padding:7px 10px;font-size:14.5px;line-height:1.4;max-width:92%}
+.m .k{font-size:12px;font-weight:700;margin-bottom:2px;opacity:.85}
+.m .k span{font-weight:400;opacity:.8;margin-left:6px}
+.m.pytanie{background:#26444b;color:#fff;align-self:flex-start}
+.m.odpowiedz{background:#1f3a5a;color:#e1eeff;align-self:flex-end}
+.m.powiadomienie{background:#12261c;color:#cfe9d8;border-left:3px solid #2f9a5f;border-radius:6px;align-self:stretch;max-width:none}
+.m.powiadomienie .k{color:#6fd39a}
+.dz{align-self:center;color:#7f9694;font-size:12px;padding:4px 0}
+#czat-pokaz{position:fixed;right:16px;bottom:16px;z-index:49;background:#1f3a5a;color:#fff;border:1px solid #3d6a99;border-radius:999px;
+  padding:10px 16px;font:700 15px "Source Sans 3",system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+#czat-pokaz i{font-style:normal;background:var(--ember);border-radius:999px;padding:1px 7px;margin-left:6px;font-size:12.5px}
+#czat-pokaz i:empty{display:none}
+body.czat-otwarty #czat-pokaz{display:none}
+@media (min-width:1100px){body.czat-otwarty{padding-right:380px}}
+@media print{#czat,#czat-pokaz{display:none}body.czat-otwarty{padding-right:0}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Środa 16.12: wyprawy</h1>
+  <p class="sub">Obchody (zbiory, kadzie, zwierzęta, braki) przychodzą dziś <b>na czat w grze</b>, z nazwą karty na początku. Komunikat robi ten, kto jest wolny i najbliżej. Cała reszta to ta karta: „robocze” i „zapasowy” na statek, Mgły przy „mistlands”, wypłynięcie.</p>
+  <div class="meta"><span><b>Stan:</b> zapis 279 (13.12)</span><span><b>Fragmenty pieczęciołamacza:</b> 8/9 (VALH-45)</span><span><b>Rafinowany eitr:</b> 1, cel 40</span><span><b>Materiał na portale:</b> starczy na 8</span></div>
+  <p class="note">Wyprawa jak w niedzielę: gracz z tarczą z przodu, gracz z Laską ochronną, gracz z łukiem i Lodowymi strzałami.</p>
+</div></header>
+
+<section id="teraz"><div class="wrap"><h2>Teraz w świecie</h2><p class="stan" id="teraz-stan"></p><div class="tgrid" id="teraz-lista"></div></div></section>
+<aside id="czat" aria-label="Czat z gry"><header><h2>Czat</h2><button id="czat-zwin" type="button" title="Zwiń czat">→</button></header><p class="pod">W grze: <b>/s !ai pytanie</b> · odpowiedzi czatbota · co jest gotowe</p><div id="czat-lista"></div></aside><button id="czat-pokaz" type="button">Czat<i id="czat-nowe"></i></button>
+<script type="application/json" id="teraz-dane">{"zapis": {"nr": 290, "zapisano": "2026-12-16T21:13:47+01:00", "czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "pozycje": [{"rodzaj": "uprawa", "co": "Jęczmień", "gdzie": "przy portalu „równiny”", "karta": "zniwiarz", "stan": "w_toku", "ile_gotowe": 0, "ile_razem": 249, "gotowe_od": {"czas_s": 403725.6, "dzien": 336, "godzina": "10:30"}, "gotowe_do": {"czas_s": 404745.6, "dzien": 337, "godzina": "06:54"}, "komunikat": "Żniwiarz: Do zbioru: Jęczmień (249) przy portalu „równiny”. Posadź z powrotem z plonu."}, {"rodzaj": "uprawa", "co": "Cebula", "gdzie": "w bazie", "karta": "gospodarz", "stan": "w_toku", "ile_gotowe": 1, "ile_razem": 101, "gotowe_od": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "gotowe_do": {"czas_s": 403185.6, "dzien": 335, "godzina": "23:42"}, "komunikat": "Gospodarz: Do zbioru: Cebula (101) w bazie. Posadź z powrotem: Nasiona cebuli (w skrzyniach 321)."}, {"rodzaj": "uprawa", "co": "Nasiona cebuli", "gdzie": "w bazie", "karta": "gospodarz", "stan": "w_toku", "ile_gotowe": 0, "ile_razem": 24, "gotowe_od": {"czas_s": 402165.6, "dzien": 335, "godzina": "03:18"}, "gotowe_do": {"czas_s": 403125.6, "dzien": 335, "godzina": "22:30"}, "komunikat": "Gospodarz: Do zbioru: Nasiona cebuli (24) w bazie."}, {"rodzaj": "zwierzeta", "co": "Głodne zwierzęta", "gdzie": "zagrody", "karta": "gospodarz", "stan": "uwaga", "ile_gotowe": 4, "ile_razem": 2, "gotowe_od": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "gotowe_do": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "komunikat": "Gospodarz: Głodne zwierzęta, dorzuć karmy do zagród: Kura 2/2 w bazie; Lox 2/2 przy portalu „wieza”."}, {"rodzaj": "braki", "co": "Do posadzenia", "gdzie": "pola", "karta": "gospodarz", "stan": "uwaga", "ile_gotowe": 0, "ile_razem": 1, "gotowe_od": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "gotowe_do": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "komunikat": "Gospodarz: Do posadzenia: Rzepa 29/30 (nic nie rośnie), Nasiona rzepy w skrzyniach: 32."}, {"rodzaj": "braki", "co": "Surowce", "gdzie": "skrzynie", "karta": "gospodarz", "stan": "uwaga", "ile_gotowe": 0, "ile_razem": 3, "gotowe_od": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "gotowe_do": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "komunikat": "Gospodarz: Surowce poniżej celu: Plaster miodu 17/60 (+9 w ulach), Jajko 4/60 (+2 w kurniku do zebrania), Mięso Lox'a 0/20."}, {"rodzaj": "uprawa", "co": "Ptyś jotuni", "gdzie": "przy portalu „królowa”", "karta": "straznik", "stan": "gotowe", "ile_gotowe": 207, "ile_razem": 207, "gotowe_od": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "gotowe_do": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "komunikat": "Strażnik Grzybni: Do zbioru: Ptyś jotuni (207) przy portalu „królowa”. Posadź z powrotem z plonu."}, {"rodzaj": "kadz", "co": "Brzeczka miodowa: Lekki krok", "gdzie": "w bazie", "karta": "kucharz", "stan": "w_toku", "ile_gotowe": 0, "ile_razem": 3, "gotowe_od": {"czas_s": 400545.6, "dzien": 333, "godzina": "18:54"}, "gotowe_do": {"czas_s": 401265.6, "dzien": 334, "godzina": "09:18"}, "komunikat": "Kucharz: Kadzie w bazie gotowe (3): odbierz 18× Miód pitny lekkiego kroku."}, {"rodzaj": "braki", "co": "Piknikowe ciasta z Równin / Grzybowa selekcja z Krainy Mgieł / Dar żeglarza / Sycący gulasz górskiego drwala", "gdzie": "skrzynie", "karta": "kucharz", "stan": "uwaga", "ile_gotowe": 0, "ile_razem": 2, "gotowe_od": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "gotowe_do": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "komunikat": "Kucharz: Mało jedzenia na HP: Piknikowe ciasta z Równin 0, Grzybowa selekcja z Krainy Mgieł 0, Dar żeglarza 0,\nSycący gulasz górskiego drwala 0 (razem 0/2).\nUgotuj 2× Piknikowe ciasta z Równin: weź Bochen chleba 6, Nordycka Malina 10, Pasztecik z Lox'a 4, Selekcja zielarza z Krain Traw 2."}, {"rodzaj": "braki", "co": "Zając na mglisto", "gdzie": "skrzynie", "karta": "kucharz", "stan": "uwaga", "ile_gotowe": 16, "ile_razem": 20, "gotowe_od": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "gotowe_do": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "komunikat": "Kucharz: Mało jedzenia na HP: Zając na mglisto 16/20.\nUgotuj 4× Zając na mglisto: weź Marchew 8, Mięso zająca 4, Ptyś jotuni 12."}, {"rodzaj": "braki", "co": "Miód pitny mocnego uzdrowienia", "gdzie": "skrzynie", "karta": "kucharz", "stan": "uwaga", "ile_gotowe": 17, "ile_razem": 18, "gotowe_od": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "gotowe_do": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "komunikat": "Kucharz: Mało potionów: Miód pitny mocnego uzdrowienia 17/18.\nNastaw 1 brzeczkę (= 6 szt.): weź Zakrzep 4, Plaster miodu 10, Galaretka królewska 5."}, {"rodzaj": "braki", "co": "Miód pitny ciągłej kondycji", "gdzie": "skrzynie", "karta": "kucharz", "stan": "uwaga", "ile_gotowe": 6, "ile_razem": 12, "gotowe_od": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "gotowe_do": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "komunikat": "Kucharz: Mało potionów: Miód pitny ciągłej kondycji 6/12.\nNastaw 1 brzeczkę (= 6 szt.): weź Nordycka Malina 10, Ptyś jotuni 10, Sok roślinny 10."}, {"rodzaj": "braki", "co": "Surowce", "gdzie": "skrzynie", "karta": "lowca", "stan": "uwaga", "ile_gotowe": 0, "ile_razem": 2, "gotowe_od": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "gotowe_do": {"czas_s": 400185.6, "dzien": 333, "godzina": "11:42"}, "komunikat": "Łowca Mgieł: Surowce poniżej celu: Rafinowany eitr 0/40, Sok roślinny 17/40."}]}</script>
+<script type="application/json" id="czat-dane">{"wpisy": [{"kto": "Gracz", "rodzaj": "pytanie", "tekst": "test", "ts": "2026-12-11T16:02:38+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "słyszę: test", "ts": "2026-12-11T16:02:38+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "jakie zadania są teraz W toku w VALH?", "ts": "2026-12-11T16:06:29+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "W projekcie VALH w statusie W toku są teraz dwa zadania: VALH-51 (Eksploracja: bot na czacie Valheim, przypisane do Poches) oraz VALH-14 (Portal do czarnego lasu przy spawnerze szarłów, przypisane do gracz).", "ts": "2026-12-11T16:06:39+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "jakie zadania sa teraz in progress w sprincie", "ts": "2026-12-13T16:16:10+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "W aktywnym sprincie w toku jest 6 zadań: VALH-55 (ingest świata do dane/stan-swiata.json), VALH-54 (dzisiejsza sesja), VALH-39 (zwierzęta: loxy i dziki - gracz), VALH-38 (jęczmień i wiatraki - gracz), VALH-30 (obchód bazy: miód, kurnik, warzywa - gracz) oraz VALH-26 (farma Ptysiów jotuni i Magikubków - gracz).", "ts": "2026-12-13T16:16:29+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "z czego sie robi tarcze z eitru", "ts": "2026-12-13T16:18:09+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "Magiczną tarczę z eitru tworzy Laska Ochrony. Wytwarza się ją na Stole do Galdr z 20x Drewno Yggdrasila, 4x Zakrzep i 16x Rafinowany eitr.", "ts": "2026-12-13T16:18:36+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "po co trzeba zebrac aktualnie szlachetne drewno, przejrzyj zadania", "ts": "2026-12-13T16:20:28+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "Szlachetne drewno jest potrzebne głównie na portale (20 sztuk na jeden): w dzisiejszej sesji stawiamy 2 nowe portale na farmę grzybów i pod Zainfekowaną kopalnię, a w zadaniu VALH-57 szykujemy też 2 awaryjne komplety na portal do statku i przy bazie. Dodatkowo Żniwiarz Równin ma ściąć 5 brzóz przy polu jęczmienia, żeby podbić zapas z 54 do około 100 sztuk.", "ts": "2026-12-13T16:21:00+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "kiedy sie przebrewują potiony", "ts": "2026-12-13T17:14:44+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "Fermentacja w kadzi trwa 40 minut (2400 sekund) od momentu wlania brzeczki miodowej. Czytnik świata nie zapisał jeszcze aktualnego stanu kadzi, więc nie mogę sprawdzić, ile dokładnie minut zostało obecnym miksturom.", "ts": "2026-12-13T17:14:51+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "jakie zadania sa do mnie przypisane", "ts": "2026-12-13T17:25:17+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "Masz w Jirze przypisane dwa zadania: VALH-38 (Jęczmień i wiatraki – zbiór, odsadzanie, mąka, w toku) oraz techniczne VALH-59 (Częstszy sync zapisu świata na Dysk, do zrobienia).", "ts": "2026-12-13T17:25:39+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "co mam zrobic po handoffie od kuby", "ts": "2026-12-13T17:27:20+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "W Jirze masz przypisaną rolę Gospodarza (zadania VALH-30 i VALH-39). Zbierz 7 uli, nakarm kury Mniszkiem, zbierz i posadź ponownie ok. 63 Cebule i 74 Marchwie, a przez portal wieza nakarm 4 Loxy i ubij 2 (nie Mat i nie cielę). Zbierz też 2 dzikie ule (520 m na zach.-płd.-zach. od hubu) na nowe ule w bazie, a jeśli po skończeniu Oczu Szarła będzie mniej niż 20, idź na szarły.", "ts": "2026-12-13T17:27:41+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "gdzie mam szukac uli xd?", "ts": "2026-12-13T17:29:35+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "Dzikich uli szukaj w opuszczonych drewnianych chatach i ruinach na Łąkach (często wiszą pod dachem albo na ścianach). Kiedy rozwalisz taki ul, wypadnie z niego królowa pszczół, z której postawisz własny Ul w bazie.", "ts": "2026-12-13T17:29:49+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "zakonczylem zadania zniwiarza, wez zaznacz w jirze", "ts": "2026-12-13T18:07:41+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "Na czacie w grze działam tylko w trybie odczytu, więc nie mogę sam zmienić statusu w Jirze. Przesuń proszę zadania żniwiarza na gotowe bezpośrednio w Jirze w projekcie VALH albo poproś o to poza czatem w grze.", "ts": "2026-12-13T18:07:48+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "jaka karta roli  jest free w jirze i trzeba ogarnac", "ts": "2026-12-13T19:16:28+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "Wolne karty ról w Jirze (Do zrobienia, bez przypisania) to: VALH-39 (Zwierzęta: loxy i dziki – karmienie, rozmnażanie, mięso), VALH-30 (Obchód bazy: miód, kurnik, warzywa), VALH-31 (Potiony i wina – brzeczki) oraz VALH-29 (Gotowanie – zapas jedzenia z Krainy Mgieł i uczty). Najwyższy priorytet z wolnych mają VALH-39 i VALH-30.", "ts": "2026-12-13T19:16:46+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "jakie jedzenie na eitr mozna craftowac itemami które mamy dostępne", "ts": "2026-12-13T19:32:55+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "Czytnik świata nie zapisał jeszcze stanu skrzyń, więc nie mogę sprawdzić, jakie składniki mamy obecnie w bazie. Gdy tylko plik ze stanem świata zostanie wygenerowany, podam dokładnie, jakie jedzenie na eitr możemy przygotować.", "ts": "2026-12-13T19:33:01+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "czy z wilka robi sie cos wiecej oprocz szaszlyka???", "ts": "2026-12-13T19:52:02+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "Z samego mięsa wilka poza Szaszłykiem z wilka możesz upiec na ruszcie Pieczone mięso wilka. Z pozostałych łupów (Skóra wilka i Kieł wilka) zrobisz też między innymi Kamizelkę z wilka, Spodnie z wilka, pelerynę, włócznię oraz Dywan z wilka.", "ts": "2026-12-13T19:52:13+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "czy dziki mogą jeść nordyckie maliny", "ts": "2026-12-16T18:13:42+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "dziki jedza nordyckie malny?", "ts": "2026-12-16T18:13:44+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "[zapis 279, dz. 323 00:03] Nie, dziki nie jedzą nordyckich malin (te są dla loxów). Dziki można karmić zwykłymi malinami, jagodami, grzybami, marchewką, rzepą albo cebulą.", "ts": "2026-12-16T18:13:54+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "[zapis 279, dz. 323 00:03] Nie, dziki nie jedzą Nordyckiej Maliny (tę jedzą loxy). Dziki jedzą Maliny, Jagody, Grzyby, Marchewkę, Rzepę oraz Cebulę.", "ts": "2026-12-16T18:14:09+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "czy jęczmień jest gotowy do zbierania", "ts": "2026-12-16T18:19:04+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "[zapis 279, dz. 323 00:03] Jęczmień przy portalu równiny jeszcze nie jest gotowy do zebrania. Wszystkie 218 sztuk nadal rośnie, a gotowych jest 0.", "ts": "2026-12-16T18:19:17+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "co mam gotowac", "ts": "2026-12-16T18:20:44+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "[zapis 279, dz. 323 00:03] W skrzyniach brakuje Gluta szperacza (możesz zrobić 210 sztuk) oraz Kurczaka w miodzie (możesz zrobić 14 sztuk). Z jedzenia z Równin możesz też dorobić 4 Piknikowe ciasta z Równin, 3 Kaszanki i 36 Bochenków chleba.", "ts": "2026-12-16T18:21:00+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "co robi vananidir", "ts": "2026-12-16T18:35:11+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "[zapis 279, dz. 323 00:03] Nasycony Vananidir to miód pitny powstający z Brzeczki miodowej: Vananidir, który wzmacnia cię podczas pływania w wodzie. W naszych skrzyniach ani przepisach w bazie nie ma go teraz na stanie.", "ts": "2026-12-16T18:35:49+01:00"}, {"kto": "Gracz", "rodzaj": "pytanie", "tekst": "skad sie bierze odsysarki do soku ygdrasila", "ts": "2026-12-16T18:49:42+01:00"}, {"do": "Gracz", "kto": "Czatbot", "rodzaj": "odpowiedz", "tekst": "[zapis 279, dz. 323 00:03] Odsysarkę soków stawia się młotkiem budowlanym z 10 sztuk drewna z Yggdrasila, 5 czarnego metalu i 1 igły Dvergrów. Igłę Dvergrów zdobywa się ze skrzyń w obozach lub wieżach Dvergrów w Krainie Mgieł (można ją też odzyskać, rozbierając już postawioną odsysarkę). W naszych skrzyniach nie ma obecnie zapasowych igieł Dvergrów.", "ts": "2026-12-16T18:50:06+01:00"}]}</script>
+<script type="application/json" id="teraz-cfg">{"odpytuj": true}</script>
+<script type="application/json" id="teraz-karty">{"zniwiarz": ["ᚱ", "Żniwiarz"], "gospodarz": ["ᚠ", "Gospodarz"], "straznik": ["ᛉ", "Strażnik Grzybni"], "kucharz": ["ᚲ", "Kucharz"], "lowca": ["ᛁ", "Łowca Mgieł"], "": ["ᛟ", "Drużyna"]}</script>
+<main class="band"><div class="wrap cards">
+<article class="card" id="wyprawy"><div class="big">ᛏ</div>
+<h2>Wyprawy</h2><p class="flav">Wybieramy Mgły przy „mistlands”, a statek czeka z portalami na dalszą drogę.</p>
+<div class="tags"><span>VALH-45</span><span>Kraina Mgieł</span><span>Długi statek</span><span class="warn">Szperacze żołnierze w kopalniach</span></div>
+<p class="take"><b>Zabierz:</b> uczta zjedzona w bazie, 2 dania na życie i 2 na kondycję, Mocne uzdrowienie (jest 11: <b>gracz 3</b>, reszta po 1–2), <b>Kilof z czarnego metalu</b> (co najmniej dwie osoby), Młot, światło, wolne miejsca na tkankę</p>
+<ol>
+<li class="sec">Na start: „robocze” na statek (1–2 osoby, ok. 15 min)</li>
+<li>Hub → <b>„robocze”</b>. Rozbierz ten portal Młotem, materiał wraca do plecaka.</li>
+<li><b>250 kroków na północ:</b> portal <b>„królowa”</b> → do bazy.</li>
+<li><b>W hubie postaw nowy portal „zapasowy”</b> (20 Szlachetnego drewna, 10 Oczu Szarła, 2 Rdzenie pomiotu Surtra ze skrzyń). Na razie bez pary, to normalne.</li>
+<li>Ze skrzyń weź na statek: <b>materiał na drugi koniec „zapasowego”</b> (te same ilości), <b>30 Drewna</b> na 3 Stoły warsztatowe (bez stołu portalu nie postawisz), Młot, jedzenie i potiony na drogę. Materiał na „robocze” masz z rozbiórki, na „mistlands” dojdzie przy wypłynięciu.</li>
+<li>Hub → <b>„mistlands”</b>. <b>Długi statek</b> stoi <b>260 kroków na wschód</b> od portalu. Wszystko do ładowni.</li>
+<li class="sec">Mgły przy „mistlands”: wszyscy, kto gdzie chce</li>
+<li>Odległości od portalu „mistlands”:</li>
+<li><b>Nieodwiedzone Zainfekowane kopalnie:</b> 425 kroków na <b>południowy zachód</b>, 425 na <b>północ</b>, 630 na <b>zachód</b>. W którejś jest <b>9. Fragment pieczęciołamacza</b> (niebieska gablota). Do kopalni nie schodź sam: Szperacze żołnierze.</li>
+<li><b>Całe czaszki olbrzymów</b> (kilof → Miękka tkanka, ok. 60 z jednej): 255 kroków na <b>południowy wschód</b>, 335 i 485 na <b>północny zachód</b>, 565 i 650 na <b>południowy zachód</b>. Tkanka do <b>Rafinerii Eitru</b> w bazie (eitru jest 1, cel 40).</li>
+<li><b>Fragment 9/9:</b> Stół do Galdr → <b>Pieczęciołamacz</b>, do skrzyni wyprawowej. Otwiera cytadelę 14 kroków od „królowa”. Kiedy Królowa: decydujemy razem.</li>
+<li>Kto zginie: idziecie po grób razem. Ciekawe miejsca: pinezka, a w bazie mapa na <b>Stół kartograficzny</b> i z powrotem.</li>
+<li class="sec">Wypływamy (dopiero gdy Mgły wybrane i wszyscy gotowi)</li>
+<li>Wszyscy na statek. <b>Ostatni rozbiera „mistlands” po stronie Mgieł</b> i bierze materiał na statek. Koniec w hubie zostaje.</li>
+<li>Pierwszy postój: <b>Stół warsztatowy i portal „mistlands”</b>. Od razu łączy się z hubem. Następny postój: <b>„robocze”</b>. <b>„zapasowy”</b> stawiacie, gdy trzeba trzeciego miejsca albo szybkiej drogi do domu ze statku.</li>
+<li>Przy „królowa” zostają jeszcze 2 nieodwiedzone kopalnie (740 kroków na południe, 810 na południowy zachód) i czaszka (840 na południowy zachód). Pieszo, kiedy ktoś ma czas.</li>
+<li class="sec">Portale: zasady</li>
+<li><b>Para to dwa portale z tą samą nazwą.</b> Nigdy trzeci o tej samej nazwie: nie wiadomo, dokąd przeniesie.</li>
+<li><b>Końce w hubie stoją zawsze.</b> Przenosimy tylko „robocze”, „mistlands” i „zapasowy”.</li>
+<li><b>Nowy portal nazwij od razu.</b> Bez nazwy połączy się ze starym portalem bez nazwy przy ołtarzu Starca.</li>
+<li><b>Rozbierasz portal tylko wtedy, gdy masz inną drogę do domu</b> (albo stoisz na statku z materiałem na nowy).</li>
+<li><b>Przez portale przejdzie wszystko</b>, także ruda i metale. W skrzyniach jest jeszcze materiał na 8 portali, gdyby coś przepadło.</li>
+</ol>
+<div class="res">„robocze” i „zapasowy” na statku · Fragmenty 8 → <b>9</b> → <b>Pieczęciołamacz</b> · Miękka tkanka: 5 czaszek, ok. <b>300</b> · statek gotowy do drogi</div></article>
+</div></main>
+<footer class="band"><div class="wrap">Źródła: odczyt zapisu świata FROGGYRAVEN nr 279 (13.12): portale, kopalnie, czaszki, skrzynie. Kierunki i odległości liczone od portalu, w linii prostej (1 krok = 1 m). Przepis Pieczęciołamacza z danych gry.</div></footer>
+<script>{
+let D=JSON.parse(document.getElementById('teraz-dane').textContent);
+const K=JSON.parse(document.getElementById('teraz-karty').textContent);
+const cfg=JSON.parse(document.getElementById('teraz-cfg').textContent);
+let C=JSON.parse(document.getElementById('czat-dane').textContent);
+let zap=Date.parse(D.zapis.zapisano);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const zeg=s=>{const d=Math.floor(s/1200),f=(s%1200)/1200*24,h=Math.floor(f),m=Math.floor((f-h)*60);return `dzień ${d}, ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}`};
+const godz=ms=>new Date(ms).toLocaleTimeString('pl-PL',{hour:'2-digit',minute:'2-digit'});
+function draw(){
+  const now=Date.now(), ts=D.zapis.czas_s+Math.max(0,(now-zap)/1000);
+  document.getElementById('teraz-stan').innerHTML=`Zapis <b>${esc(D.zapis.nr)}</b> z <b>${esc(godz(zap))}</b> · teraz w grze ok. <b>${esc(zeg(ts))}</b> (u nas ${esc(godz(now))}) · lista odświeża się przy każdym zapisie świata, odliczanie na bieżąco`;
+  const grupy={};
+  for(const p of D.pozycje){
+    // gotowe dopiero, gdy dojrzało wszystko (gotowe_do), tak jak liczy czat; wcześniej: część gotowa
+    const od=p.gotowe_od.czas_s, doo=p.gotowe_do.czas_s;
+    const gotowe=p.stan==='gotowe'||(p.stan==='w_toku'&&ts>=doo), czesc=!gotowe&&p.stan==='w_toku'&&ts>=od;
+    // braki kuchni: jest plan („Ugotuj …”, „Nastaw …”) = da się zrobić teraz; same „nie ugotujesz” = brakuje składników
+    const plan=/\n(Ugotuj|Nastaw) /.test(p.komunikat), nieDa=/nie (ugotujesz|nastawisz)/.test(p.komunikat);
+    const rodz=p.stan==='uwaga'?(plan?0:2):gotowe?0:1;
+    const lin=p.komunikat.split('\n'); const pref=lin[0].indexOf(': ');
+    if(pref>0&&pref<40)lin[0]=lin[0].slice(pref+2);
+    let b;
+    if(rodz===0)b=plan?'<span class="b gotowe">możesz zrobić</span>':'<span class="b gotowe">gotowe</span>';
+    else if(rodz===2)b=nieDa?'<span class="b uwaga">brakuje składników</span>':'<span class="b uwaga">uwaga</span>';
+    else{const min=Math.ceil((doo-ts)/60);b=`<span class="b czeka">${czesc?'część gotowa<br>całość ':''}za ${min} min</span>`;
+      lin.push(`Gotowe: w grze dzień ${p.gotowe_do.dzien}, ${p.gotowe_do.godzina} · u nas ok. ${godz(now+(doo-ts)*1000)}`)}
+    (grupy[p.karta??'']=grupy[p.karta??'']||[]).push({rodz,od:doo,b,lin});
+  }
+  const kol=Object.keys(K);
+  const html=kol.filter(k=>grupy[k]).map(k=>{
+    const lista=grupy[k].sort((a,b)=>a.rodz-b.rodz||a.od-b.od);
+    return `<div class="tk"><h3><span>${esc(K[k][0])}</span>${esc(K[k][1])}</h3>`+lista.map(x=>`<div class="tp">${x.b}<div class="t">${x.lin.map(l=>`<div>${esc(l)}</div>`).join('')}</div></div>`).join('')+'</div>';
+  }).join('');
+  document.getElementById('teraz-lista').innerHTML=html||'<p class="pusto">Nic do zrobienia.</p>';
+  drawCzat();
+}
+// czat w bocznym panelu: najnowsze na dole, przewija się samo, gdy byłeś na dole; zwinięty = licznik nowych na przycisku
+const czatKlucz='valh-czat-widziane', panelKlucz='valh-czat-zwiniety';
+let czatOstatni='';
+function czatOtworz(tak){
+  document.body.classList.toggle('czat-otwarty',tak);
+  try{localStorage.setItem(panelKlucz,tak?'0':'1')}catch(e){}
+  if(tak){const el=document.getElementById('czat-lista');el.scrollTop=el.scrollHeight;czatWidziane()}
+}
+function czatWidziane(){const w=C&&C.wpisy||[];if(w.length)try{localStorage.setItem(czatKlucz,w[w.length-1].ts)}catch(e){}licznik()}
+function licznik(){
+  let ost='';try{ost=localStorage.getItem(czatKlucz)||''}catch(e){}
+  const n=(C&&C.wpisy||[]).filter(x=>Date.parse(x.ts)>Date.parse(ost||0)).length;
+  document.getElementById('czat-nowe').textContent=document.body.classList.contains('czat-otwarty')||!n?'':n;
+}
+function drawCzat(){
+  const el=document.getElementById('czat-lista'); if(!el)return;
+  const w=(C&&C.wpisy||[]).slice(-60), dzis=new Date().toDateString();
+  const klucz=w.length?w[w.length-1].ts+w.length:'';
+  if(klucz===czatOstatni){licznik();return}
+  czatOstatni=klucz;
+  const naDole=el.scrollHeight-el.scrollTop-el.clientHeight<60;
+  const kto=x=>x.rodzaj==='odpowiedz'?'Czatbot'+(x.do&&x.do!=='Gracz'?' → '+x.do:''):x.rodzaj==='powiadomienie'?'Gotowe':x.kto;
+  let dzien='', h='';
+  for(const x of w){
+    const d=new Date(x.ts), ds=d.toDateString();
+    if(ds!==dzien){dzien=ds;h+=`<div class="dz">${ds===dzis?'dziś':esc(d.toLocaleDateString('pl-PL',{weekday:'short',day:'numeric',month:'numeric'}))}</div>`}
+    h+=`<div class="m ${esc(x.rodzaj)}"><div class="k">${esc(kto(x))}<span>${esc(godz(d))}</span></div><div>${esc(x.tekst)}</div></div>`;
+  }
+  el.innerHTML=h||'<p class="pusto">Jeszcze nic. W grze wpisz <b>/s !ai pytanie</b>.</p>';
+  if(naDole||!el.dataset.byl){el.scrollTop=el.scrollHeight;el.dataset.byl=1}
+  if(document.body.classList.contains('czat-otwarty')&&naDole)czatWidziane();else licznik();
+}
+document.getElementById('czat-zwin').onclick=()=>czatOtworz(false);
+document.getElementById('czat-pokaz').onclick=()=>czatOtworz(true);
+document.getElementById('czat-lista').addEventListener('scroll',e=>{const el=e.target;if(el.scrollHeight-el.scrollTop-el.clientHeight<60)czatWidziane()});
+{let zw='';try{zw=localStorage.getItem(panelKlucz)}catch(e){}
+ document.body.classList.toggle('czat-otwarty',zw!=='1'&&matchMedia('(min-width:1100px)').matches)}
+async function odswiez(){
+  try{
+    const t=Date.now(), [a,b]=await Promise.all(['teraz.json','czat.json'].map(f=>fetch(f+'?t='+t,{cache:'no-store'})));
+    if(a.ok){D=await a.json();zap=Date.parse(D.zapis.zapisano)}
+    if(b.ok)C=await b.json();
+    draw();
+  }catch(e){}
+}
+draw(); setInterval(draw,20000);
+if(cfg.odpytuj)setInterval(odswiez,60000);
+}</script>
+</body>
+</html>

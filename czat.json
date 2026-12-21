@@ -1,0 +1,251 @@
+{
+ "wpisy": [
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "test",
+   "ts": "2026-12-11T16:02:38+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "słyszę: test",
+   "ts": "2026-12-11T16:02:38+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "jakie zadania są teraz W toku w VALH?",
+   "ts": "2026-12-11T16:06:29+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "W projekcie VALH w statusie W toku są teraz dwa zadania: VALH-51 (Eksploracja: bot na czacie Valheim, przypisane do Poches) oraz VALH-14 (Portal do czarnego lasu przy spawnerze szarłów, przypisane do gracz).",
+   "ts": "2026-12-11T16:06:39+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "jakie zadania sa teraz in progress w sprincie",
+   "ts": "2026-12-13T16:16:10+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "W aktywnym sprincie w toku jest 6 zadań: VALH-55 (ingest świata do dane/stan-swiata.json), VALH-54 (dzisiejsza sesja), VALH-39 (zwierzęta: loxy i dziki - gracz), VALH-38 (jęczmień i wiatraki - gracz), VALH-30 (obchód bazy: miód, kurnik, warzywa - gracz) oraz VALH-26 (farma Ptysiów jotuni i Magikubków - gracz).",
+   "ts": "2026-12-13T16:16:29+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "z czego sie robi tarcze z eitru",
+   "ts": "2026-12-13T16:18:09+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "Magiczną tarczę z eitru tworzy Laska Ochrony. Wytwarza się ją na Stole do Galdr z 20x Drewno Yggdrasila, 4x Zakrzep i 16x Rafinowany eitr.",
+   "ts": "2026-12-13T16:18:36+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "po co trzeba zebrac aktualnie szlachetne drewno, przejrzyj zadania",
+   "ts": "2026-12-13T16:20:28+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "Szlachetne drewno jest potrzebne głównie na portale (20 sztuk na jeden): w dzisiejszej sesji stawiamy 2 nowe portale na farmę grzybów i pod Zainfekowaną kopalnię, a w zadaniu VALH-57 szykujemy też 2 awaryjne komplety na portal do statku i przy bazie. Dodatkowo Żniwiarz Równin ma ściąć 5 brzóz przy polu jęczmienia, żeby podbić zapas z 54 do około 100 sztuk.",
+   "ts": "2026-12-13T16:21:00+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "kiedy sie przebrewują potiony",
+   "ts": "2026-12-13T17:14:44+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "Fermentacja w kadzi trwa 40 minut (2400 sekund) od momentu wlania brzeczki miodowej. Czytnik świata nie zapisał jeszcze aktualnego stanu kadzi, więc nie mogę sprawdzić, ile dokładnie minut zostało obecnym miksturom.",
+   "ts": "2026-12-13T17:14:51+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "jakie zadania sa do mnie przypisane",
+   "ts": "2026-12-13T17:25:17+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "Masz w Jirze przypisane dwa zadania: VALH-38 (Jęczmień i wiatraki – zbiór, odsadzanie, mąka, w toku) oraz techniczne VALH-59 (Częstszy sync zapisu świata na Dysk, do zrobienia).",
+   "ts": "2026-12-13T17:25:39+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "co mam zrobic po handoffie od kuby",
+   "ts": "2026-12-13T17:27:20+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "W Jirze masz przypisaną rolę Gospodarza (zadania VALH-30 i VALH-39). Zbierz 7 uli, nakarm kury Mniszkiem, zbierz i posadź ponownie ok. 63 Cebule i 74 Marchwie, a przez portal wieza nakarm 4 Loxy i ubij 2 (nie Mat i nie cielę). Zbierz też 2 dzikie ule (520 m na zach.-płd.-zach. od hubu) na nowe ule w bazie, a jeśli po skończeniu Oczu Szarła będzie mniej niż 20, idź na szarły.",
+   "ts": "2026-12-13T17:27:41+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "gdzie mam szukac uli xd?",
+   "ts": "2026-12-13T17:29:35+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "Dzikich uli szukaj w opuszczonych drewnianych chatach i ruinach na Łąkach (często wiszą pod dachem albo na ścianach). Kiedy rozwalisz taki ul, wypadnie z niego królowa pszczół, z której postawisz własny Ul w bazie.",
+   "ts": "2026-12-13T17:29:49+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "zakonczylem zadania zniwiarza, wez zaznacz w jirze",
+   "ts": "2026-12-13T18:07:41+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "Na czacie w grze działam tylko w trybie odczytu, więc nie mogę sam zmienić statusu w Jirze. Przesuń proszę zadania żniwiarza na gotowe bezpośrednio w Jirze w projekcie VALH albo poproś o to poza czatem w grze.",
+   "ts": "2026-12-13T18:07:48+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "jaka karta roli  jest free w jirze i trzeba ogarnac",
+   "ts": "2026-12-13T19:16:28+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "Wolne karty ról w Jirze (Do zrobienia, bez przypisania) to: VALH-39 (Zwierzęta: loxy i dziki – karmienie, rozmnażanie, mięso), VALH-30 (Obchód bazy: miód, kurnik, warzywa), VALH-31 (Potiony i wina – brzeczki) oraz VALH-29 (Gotowanie – zapas jedzenia z Krainy Mgieł i uczty). Najwyższy priorytet z wolnych mają VALH-39 i VALH-30.",
+   "ts": "2026-12-13T19:16:46+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "jakie jedzenie na eitr mozna craftowac itemami które mamy dostępne",
+   "ts": "2026-12-13T19:32:55+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "Czytnik świata nie zapisał jeszcze stanu skrzyń, więc nie mogę sprawdzić, jakie składniki mamy obecnie w bazie. Gdy tylko plik ze stanem świata zostanie wygenerowany, podam dokładnie, jakie jedzenie na eitr możemy przygotować.",
+   "ts": "2026-12-13T19:33:01+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "czy z wilka robi sie cos wiecej oprocz szaszlyka???",
+   "ts": "2026-12-13T19:52:02+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "Z samego mięsa wilka poza Szaszłykiem z wilka możesz upiec na ruszcie Pieczone mięso wilka. Z pozostałych łupów (Skóra wilka i Kieł wilka) zrobisz też między innymi Kamizelkę z wilka, Spodnie z wilka, pelerynę, włócznię oraz Dywan z wilka.",
+   "ts": "2026-12-13T19:52:13+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "czy dziki mogą jeść nordyckie maliny",
+   "ts": "2026-12-16T18:13:42+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "dziki jedza nordyckie malny?",
+   "ts": "2026-12-16T18:13:44+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "[zapis 279, dz. 323 00:03] Nie, dziki nie jedzą nordyckich malin (te są dla loxów). Dziki można karmić zwykłymi malinami, jagodami, grzybami, marchewką, rzepą albo cebulą.",
+   "ts": "2026-12-16T18:13:54+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "[zapis 279, dz. 323 00:03] Nie, dziki nie jedzą Nordyckiej Maliny (tę jedzą loxy). Dziki jedzą Maliny, Jagody, Grzyby, Marchewkę, Rzepę oraz Cebulę.",
+   "ts": "2026-12-16T18:14:09+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "czy jęczmień jest gotowy do zbierania",
+   "ts": "2026-12-16T18:19:04+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "[zapis 279, dz. 323 00:03] Jęczmień przy portalu równiny jeszcze nie jest gotowy do zebrania. Wszystkie 218 sztuk nadal rośnie, a gotowych jest 0.",
+   "ts": "2026-12-16T18:19:17+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "co mam gotowac",
+   "ts": "2026-12-16T18:20:44+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "[zapis 279, dz. 323 00:03] W skrzyniach brakuje Gluta szperacza (możesz zrobić 210 sztuk) oraz Kurczaka w miodzie (możesz zrobić 14 sztuk). Z jedzenia z Równin możesz też dorobić 4 Piknikowe ciasta z Równin, 3 Kaszanki i 36 Bochenków chleba.",
+   "ts": "2026-12-16T18:21:00+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "co robi vananidir",
+   "ts": "2026-12-16T18:35:11+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "[zapis 279, dz. 323 00:03] Nasycony Vananidir to miód pitny powstający z Brzeczki miodowej: Vananidir, który wzmacnia cię podczas pływania w wodzie. W naszych skrzyniach ani przepisach w bazie nie ma go teraz na stanie.",
+   "ts": "2026-12-16T18:35:49+01:00"
+  },
+  {
+   "kto": "Gracz",
+   "rodzaj": "pytanie",
+   "tekst": "skad sie bierze odsysarki do soku ygdrasila",
+   "ts": "2026-12-16T18:49:42+01:00"
+  },
+  {
+   "do": "Gracz",
+   "kto": "Czatbot",
+   "rodzaj": "odpowiedz",
+   "tekst": "[zapis 279, dz. 323 00:03] Odsysarkę soków stawia się młotkiem budowlanym z 10 sztuk drewna z Yggdrasila, 5 czarnego metalu i 1 igły Dvergrów. Igłę Dvergrów zdobywa się ze skrzyń w obozach lub wieżach Dvergrów w Krainie Mgieł (można ją też odzyskać, rozbierając już postawioną odsysarkę). W naszych skrzyniach nie ma obecnie zapasowych igieł Dvergrów.",
+   "ts": "2026-12-16T18:50:06+01:00"
+  }
+ ]
+}
