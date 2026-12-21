@@ -61,6 +61,26 @@
    "stan": "w_toku"
   },
   {
+   "co": "Dla kuchni",
+   "gdzie": "kuchnia",
+   "gotowe_do": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "gotowe_od": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "ile_gotowe": 0,
+   "ile_razem": 1,
+   "karta": "gospodarz",
+   "komunikat": "Gospodarz: Kuchni brakuje: Plaster miodu 13 (Miód pitny mniejszego Eitru).",
+   "rodzaj": "braki",
+   "stan": "uwaga"
+  },
+  {
    "co": "Głodne zwierzęta",
    "gdzie": "zagrody",
    "gotowe_do": {
@@ -161,7 +181,7 @@
    "stan": "w_toku"
   },
   {
-   "co": "Piknikowe ciasta z Równin / Grzybowa selekcja z Krainy Mgieł / Dar żeglarza / Sycący gulasz górskiego drwala",
+   "co": "Piknikowe ciasta z Równin / Dar żeglarza / Sycący gulasz górskiego drwala",
    "gdzie": "skrzynie",
    "gotowe_do": {
     "czas_s": 400185.6,
@@ -176,7 +196,7 @@
    "ile_gotowe": 0,
    "ile_razem": 2,
    "karta": "kucharz",
-   "komunikat": "Kucharz: Mało jedzenia na HP: Piknikowe ciasta z Równin 0, Grzybowa selekcja z Krainy Mgieł 0, Dar żeglarza 0,\nSycący gulasz górskiego drwala 0 (razem 0/2).\nUgotuj 2× Piknikowe ciasta z Równin: weź Bochen chleba 6, Nordycka Malina 10, Pasztecik z Lox'a 4, Selekcja zielarza z Krain Traw 2.",
+   "komunikat": "Kucharz: Mało jedzenia na HP: Piknikowe ciasta z Równin 0, Dar żeglarza 0, Sycący gulasz górskiego drwala 0 (razem 0/2).\nUgotuj 3× Piknikowe ciasta z Równin: weź Bochen chleba 9, Nordycka Malina 15, Pasztecik z Lox'a 6, Selekcja zielarza z Krain Traw 3.",
    "rodzaj": "braki",
    "stan": "uwaga"
   },
@@ -196,7 +216,27 @@
    "ile_gotowe": 16,
    "ile_razem": 20,
    "karta": "kucharz",
-   "komunikat": "Kucharz: Mało jedzenia na HP: Zając na mglisto 16/20.\nUgotuj 4× Zając na mglisto: weź Marchew 8, Mięso zająca 4, Ptyś jotuni 12.",
+   "komunikat": "Kucharz: Mało jedzenia na HP: Zając na mglisto 16/20.\nUgotuj 16× Zając na mglisto: weź Marchew 32, Mięso zająca 16, Ptyś jotuni 48.",
+   "rodzaj": "braki",
+   "stan": "uwaga"
+  },
+  {
+   "co": "Miód pitny mniejszego Eitru",
+   "gdzie": "skrzynie",
+   "gotowe_do": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "gotowe_od": {
+    "czas_s": 400185.6,
+    "dzien": 333,
+    "godzina": "11:42"
+   },
+   "ile_gotowe": 0,
+   "ile_razem": 12,
+   "karta": "kucharz",
+   "komunikat": "Kucharz: Mało potionów: Miód pitny mniejszego Eitru 0/12.\nMiód pitny mniejszego Eitru: nie nastawisz, brakuje: Plaster miodu (jest 7, na 1 trzeba 10).",
    "rodzaj": "braki",
    "stan": "uwaga"
   },
