@@ -4,14 +4,14 @@
    "co": "Jęczmień",
    "gdzie": "przy portalu „równiny”",
    "gotowe_do": {
-    "czas_s": 404745.6,
+    "czas_s": 404732.1,
     "dzien": 337,
-    "godzina": "06:54"
+    "godzina": "06:38"
    },
    "gotowe_od": {
-    "czas_s": 403725.6,
+    "czas_s": 403772.1,
     "dzien": 336,
-    "godzina": "10:30"
+    "godzina": "11:26"
    },
    "ile_gotowe": 0,
    "ile_razem": 249,
@@ -24,14 +24,14 @@
    "co": "Cebula",
    "gdzie": "w bazie",
    "gotowe_do": {
-    "czas_s": 403185.6,
+    "czas_s": 403172.1,
     "dzien": 335,
-    "godzina": "23:42"
+    "godzina": "23:26"
    },
    "gotowe_od": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 401972.1,
+    "dzien": 334,
+    "godzina": "23:26"
    },
    "ile_gotowe": 1,
    "ile_razem": 101,
@@ -44,14 +44,14 @@
    "co": "Nasiona cebuli",
    "gdzie": "w bazie",
    "gotowe_do": {
-    "czas_s": 403125.6,
+    "czas_s": 403112.1,
     "dzien": 335,
-    "godzina": "22:30"
+    "godzina": "22:14"
    },
    "gotowe_od": {
-    "czas_s": 402165.6,
+    "czas_s": 402212.1,
     "dzien": 335,
-    "godzina": "03:18"
+    "godzina": "04:14"
    },
    "ile_gotowe": 0,
    "ile_razem": 24,
@@ -61,42 +61,22 @@
    "stan": "w_toku"
   },
   {
-   "co": "Dla kuchni",
-   "gdzie": "kuchnia",
-   "gotowe_do": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
-   },
-   "gotowe_od": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
-   },
-   "ile_gotowe": 0,
-   "ile_razem": 1,
-   "karta": "gospodarz",
-   "komunikat": "Gospodarz: Kuchni brakuje: Plaster miodu 13 (Miód pitny mniejszego Eitru).",
-   "rodzaj": "braki",
-   "stan": "uwaga"
-  },
-  {
    "co": "Głodne zwierzęta",
    "gdzie": "zagrody",
    "gotowe_do": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 401972.1,
+    "dzien": 334,
+    "godzina": "23:26"
    },
    "gotowe_od": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 401972.1,
+    "dzien": 334,
+    "godzina": "23:26"
    },
-   "ile_gotowe": 4,
-   "ile_razem": 2,
+   "ile_gotowe": 2,
+   "ile_razem": 1,
    "karta": "gospodarz",
-   "komunikat": "Gospodarz: Głodne zwierzęta, dorzuć karmy do zagród: Kura 2/2 w bazie; Lox 2/2 przy portalu „wieza”.",
+   "komunikat": "Gospodarz: Głodne zwierzęta, dorzuć karmy do zagród: Lox 2/2 przy portalu „wieza”.",
    "rodzaj": "zwierzeta",
    "stan": "uwaga"
   },
@@ -104,19 +84,19 @@
    "co": "Do posadzenia",
    "gdzie": "pola",
    "gotowe_do": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 401972.1,
+    "dzien": 334,
+    "godzina": "23:26"
    },
    "gotowe_od": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 401972.1,
+    "dzien": 334,
+    "godzina": "23:26"
    },
    "ile_gotowe": 0,
-   "ile_razem": 1,
+   "ile_razem": 2,
    "karta": "gospodarz",
-   "komunikat": "Gospodarz: Do posadzenia: Rzepa 29/30 (nic nie rośnie), Nasiona rzepy w skrzyniach: 32.",
+   "komunikat": "Gospodarz: Do posadzenia: Marchew 31/60 (nic nie rośnie), Nasiona marchwi w skrzyniach: 185;\nRzepa 29/30 (nic nie rośnie), Nasiona rzepy w skrzyniach: 32.",
    "rodzaj": "braki",
    "stan": "uwaga"
   },
@@ -124,19 +104,19 @@
    "co": "Surowce",
    "gdzie": "skrzynie",
    "gotowe_do": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 401972.1,
+    "dzien": 334,
+    "godzina": "23:26"
    },
    "gotowe_od": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 401972.1,
+    "dzien": 334,
+    "godzina": "23:26"
    },
    "ile_gotowe": 0,
    "ile_razem": 3,
    "karta": "gospodarz",
-   "komunikat": "Gospodarz: Surowce poniżej celu: Plaster miodu 17/60 (+9 w ulach), Jajko 4/60 (+2 w kurniku do zebrania), Mięso Lox'a 0/20.",
+   "komunikat": "Gospodarz: Surowce poniżej celu: Plaster miodu 13/60, Jajko 1/60, Mięso Lox'a 5/20.",
    "rodzaj": "braki",
    "stan": "uwaga"
   },
@@ -144,119 +124,139 @@
    "co": "Ptyś jotuni",
    "gdzie": "przy portalu „królowa”",
    "gotowe_do": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 405632.1,
+    "dzien": 338,
+    "godzina": "00:38"
    },
    "gotowe_od": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
-   },
-   "ile_gotowe": 207,
-   "ile_razem": 207,
-   "karta": "straznik",
-   "komunikat": "Strażnik Grzybni: Do zbioru: Ptyś jotuni (207) przy portalu „królowa”. Posadź z powrotem z plonu.",
-   "rodzaj": "uprawa",
-   "stan": "gotowe"
-  },
-  {
-   "co": "Brzeczka miodowa: Lekki krok",
-   "gdzie": "w bazie",
-   "gotowe_do": {
-    "czas_s": 401265.6,
-    "dzien": 334,
-    "godzina": "09:18"
-   },
-   "gotowe_od": {
-    "czas_s": 400545.6,
-    "dzien": 333,
-    "godzina": "18:54"
+    "czas_s": 404612.1,
+    "dzien": 337,
+    "godzina": "04:14"
    },
    "ile_gotowe": 0,
-   "ile_razem": 3,
+   "ile_razem": 220,
+   "karta": "straznik",
+   "komunikat": "Strażnik Grzybni: Do zbioru: Ptyś jotuni (220) przy portalu „królowa”. Posadź z powrotem z plonu.",
+   "rodzaj": "uprawa",
+   "stan": "w_toku"
+  },
+  {
+   "co": "Galaretka królewska",
+   "gdzie": "w kopalni przy portalu „mina”",
+   "gotowe_do": {
+    "czas_s": 415772.1,
+    "dzien": 346,
+    "godzina": "11:26"
+   },
+   "gotowe_od": {
+    "czas_s": 401972.1,
+    "dzien": 334,
+    "godzina": "23:26"
+   },
+   "ile_gotowe": 3,
+   "ile_razem": 9,
+   "karta": "straznik",
+   "komunikat": "Strażnik Grzybni: Galaretka królewska w kopalni „mina”: 3/9 (ok. 15 szt.).",
+   "rodzaj": "odrastanie",
+   "stan": "w_toku"
+  },
+  {
+   "co": "Galaretka królewska",
+   "gdzie": "w kopalni przy portalu „robocze”",
+   "gotowe_do": {
+    "czas_s": 413252.1,
+    "dzien": 344,
+    "godzina": "09:02"
+   },
+   "gotowe_od": {
+    "czas_s": 412652.1,
+    "dzien": 343,
+    "godzina": "21:02"
+   },
+   "ile_gotowe": 0,
+   "ile_razem": 2,
+   "karta": "straznik",
+   "komunikat": "Strażnik Grzybni: Galaretka królewska w kopalni „robocze”: 0/2 (ok. 0 szt.).",
+   "rodzaj": "odrastanie",
+   "stan": "w_toku"
+  },
+  {
+   "co": "Zacier wina jęczmiennego: Ognioodporność",
+   "gdzie": "w bazie",
+   "gotowe_do": {
+    "czas_s": 404252.1,
+    "dzien": 336,
+    "godzina": "21:02"
+   },
+   "gotowe_od": {
+    "czas_s": 404252.1,
+    "dzien": 336,
+    "godzina": "21:02"
+   },
+   "ile_gotowe": 0,
+   "ile_razem": 1,
    "karta": "kucharz",
-   "komunikat": "Kucharz: Kadzie w bazie gotowe (3): odbierz 18× Miód pitny lekkiego kroku.",
+   "komunikat": "Kucharz: Kadzie w bazie gotowe (1): odbierz 6× Wino jęczmienne ognioodporności.",
    "rodzaj": "kadz",
    "stan": "w_toku"
   },
   {
-   "co": "Piknikowe ciasta z Równin / Dar żeglarza / Sycący gulasz górskiego drwala",
-   "gdzie": "skrzynie",
+   "co": "Brzeczka miodowa: Mniejszy Eitr",
+   "gdzie": "w bazie",
    "gotowe_do": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 404252.1,
+    "dzien": 336,
+    "godzina": "21:02"
    },
    "gotowe_od": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 404252.1,
+    "dzien": 336,
+    "godzina": "21:02"
    },
    "ile_gotowe": 0,
-   "ile_razem": 2,
+   "ile_razem": 1,
    "karta": "kucharz",
-   "komunikat": "Kucharz: Mało jedzenia na HP: Piknikowe ciasta z Równin 0, Dar żeglarza 0, Sycący gulasz górskiego drwala 0 (razem 0/2).\nUgotuj 3× Piknikowe ciasta z Równin: weź Bochen chleba 9, Nordycka Malina 15, Pasztecik z Lox'a 6, Selekcja zielarza z Krain Traw 3.",
-   "rodzaj": "braki",
-   "stan": "uwaga"
+   "komunikat": "Kucharz: Kadzie w bazie gotowe (1): odbierz 6× Miód pitny mniejszego Eitru.",
+   "rodzaj": "kadz",
+   "stan": "w_toku"
   },
   {
-   "co": "Zając na mglisto",
-   "gdzie": "skrzynie",
+   "co": "Brzeczka miodowa: Mocne uzdrowienie",
+   "gdzie": "w bazie",
    "gotowe_do": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 404252.1,
+    "dzien": 336,
+    "godzina": "21:02"
    },
    "gotowe_od": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 404252.1,
+    "dzien": 336,
+    "godzina": "21:02"
    },
-   "ile_gotowe": 16,
-   "ile_razem": 20,
+   "ile_gotowe": 0,
+   "ile_razem": 1,
    "karta": "kucharz",
-   "komunikat": "Kucharz: Mało jedzenia na HP: Zając na mglisto 16/20.\nUgotuj 16× Zając na mglisto: weź Marchew 32, Mięso zająca 16, Ptyś jotuni 48.",
-   "rodzaj": "braki",
-   "stan": "uwaga"
+   "komunikat": "Kucharz: Kadzie w bazie gotowe (1): odbierz 6× Miód pitny mocnego uzdrowienia.",
+   "rodzaj": "kadz",
+   "stan": "w_toku"
   },
   {
    "co": "Miód pitny mniejszego Eitru",
    "gdzie": "skrzynie",
    "gotowe_do": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 401972.1,
+    "dzien": 334,
+    "godzina": "23:26"
    },
    "gotowe_od": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 401972.1,
+    "dzien": 334,
+    "godzina": "23:26"
    },
    "ile_gotowe": 0,
    "ile_razem": 12,
    "karta": "kucharz",
-   "komunikat": "Kucharz: Mało potionów: Miód pitny mniejszego Eitru 0/12.\nMiód pitny mniejszego Eitru: nie nastawisz, brakuje: Plaster miodu (jest 7, na 1 trzeba 10).",
-   "rodzaj": "braki",
-   "stan": "uwaga"
-  },
-  {
-   "co": "Miód pitny mocnego uzdrowienia",
-   "gdzie": "skrzynie",
-   "gotowe_do": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
-   },
-   "gotowe_od": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
-   },
-   "ile_gotowe": 17,
-   "ile_razem": 18,
-   "karta": "kucharz",
-   "komunikat": "Kucharz: Mało potionów: Miód pitny mocnego uzdrowienia 17/18.\nNastaw 1 brzeczkę (= 6 szt.): weź Zakrzep 4, Plaster miodu 10, Galaretka królewska 5.",
+   "komunikat": "Kucharz: Mało potionów: Miód pitny mniejszego Eitru 0/12 (+6 w kadziach i brzeczkach).\nNastaw 1 brzeczkę (= 6 szt.): weź Plaster miodu 10, Ptyś jotuni 2, Magikubek 5, Sok roślinny 5.",
    "rodzaj": "braki",
    "stan": "uwaga"
   },
@@ -264,14 +264,14 @@
    "co": "Miód pitny ciągłej kondycji",
    "gdzie": "skrzynie",
    "gotowe_do": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 401972.1,
+    "dzien": 334,
+    "godzina": "23:26"
    },
    "gotowe_od": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 401972.1,
+    "dzien": 334,
+    "godzina": "23:26"
    },
    "ile_gotowe": 6,
    "ile_razem": 12,
@@ -284,28 +284,28 @@
    "co": "Surowce",
    "gdzie": "skrzynie",
    "gotowe_do": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 401972.1,
+    "dzien": 334,
+    "godzina": "23:26"
    },
    "gotowe_od": {
-    "czas_s": 400185.6,
-    "dzien": 333,
-    "godzina": "11:42"
+    "czas_s": 401972.1,
+    "dzien": 334,
+    "godzina": "23:26"
    },
    "ile_gotowe": 0,
-   "ile_razem": 2,
+   "ile_razem": 1,
    "karta": "lowca",
-   "komunikat": "Łowca Mgieł: Surowce poniżej celu: Rafinowany eitr 0/40, Sok roślinny 17/40.",
+   "komunikat": "Łowca Mgieł: Surowce poniżej celu: Sok roślinny 33/40.",
    "rodzaj": "braki",
    "stan": "uwaga"
   }
  ],
  "zapis": {
-  "czas_s": 400185.6,
-  "dzien": 333,
-  "godzina": "11:42",
-  "nr": 290,
-  "zapisano": "2026-12-16T21:13:47+01:00"
+  "czas_s": 401972.1,
+  "dzien": 334,
+  "godzina": "23:26",
+  "nr": 291,
+  "zapisano": "2026-12-21T18:34:04+01:00"
  }
 }
