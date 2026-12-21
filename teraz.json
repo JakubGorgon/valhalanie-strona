@@ -4,12 +4,12 @@
    "co": "Jęczmień",
    "gdzie": "przy portalu „równiny”",
    "gotowe_do": {
-    "czas_s": 404732.1,
+    "czas_s": 404731.7,
     "dzien": 337,
     "godzina": "06:38"
    },
    "gotowe_od": {
-    "czas_s": 403772.1,
+    "czas_s": 403771.7,
     "dzien": 336,
     "godzina": "11:26"
    },
@@ -24,34 +24,34 @@
    "co": "Cebula, Nasiona cebuli",
    "gdzie": "w bazie",
    "gotowe_do": {
-    "czas_s": 403172.1,
-    "dzien": 335,
-    "godzina": "23:26"
+    "czas_s": 403471.7,
+    "dzien": 336,
+    "godzina": "05:26"
    },
    "gotowe_od": {
-    "czas_s": 401972.1,
-    "dzien": 334,
-    "godzina": "23:26"
+    "czas_s": 403471.7,
+    "dzien": 336,
+    "godzina": "05:26"
    },
-   "ile_gotowe": 1,
-   "ile_razem": 125,
+   "ile_gotowe": 119,
+   "ile_razem": 119,
    "karta": "gospodarz",
-   "komunikat": "Gospodarz: Do zbioru w bazie: Cebula (101), Nasiona cebuli (24).\nPosadź z powrotem: Nasiona cebuli (w skrzyniach 321).",
+   "komunikat": "Gospodarz: Do zbioru w bazie: Cebula (99), Nasiona cebuli (20).\nPosadź z powrotem: Nasiona cebuli (w skrzyniach 321).",
    "rodzaj": "uprawa",
-   "stan": "w_toku"
+   "stan": "gotowe"
   },
   {
    "co": "Głodne zwierzęta",
    "gdzie": "zagrody",
    "gotowe_do": {
-    "czas_s": 401972.1,
-    "dzien": 334,
-    "godzina": "23:26"
+    "czas_s": 403471.7,
+    "dzien": 336,
+    "godzina": "05:26"
    },
    "gotowe_od": {
-    "czas_s": 401972.1,
-    "dzien": 334,
-    "godzina": "23:26"
+    "czas_s": 403471.7,
+    "dzien": 336,
+    "godzina": "05:26"
    },
    "ile_gotowe": 2,
    "ile_razem": 1,
@@ -64,14 +64,14 @@
    "co": "Do posadzenia",
    "gdzie": "pola",
    "gotowe_do": {
-    "czas_s": 401972.1,
-    "dzien": 334,
-    "godzina": "23:26"
+    "czas_s": 403471.7,
+    "dzien": 336,
+    "godzina": "05:26"
    },
    "gotowe_od": {
-    "czas_s": 401972.1,
-    "dzien": 334,
-    "godzina": "23:26"
+    "czas_s": 403471.7,
+    "dzien": 336,
+    "godzina": "05:26"
    },
    "ile_gotowe": 0,
    "ile_razem": 2,
@@ -84,19 +84,19 @@
    "co": "Surowce",
    "gdzie": "skrzynie",
    "gotowe_do": {
-    "czas_s": 401972.1,
-    "dzien": 334,
-    "godzina": "23:26"
+    "czas_s": 403471.7,
+    "dzien": 336,
+    "godzina": "05:26"
    },
    "gotowe_od": {
-    "czas_s": 401972.1,
-    "dzien": 334,
-    "godzina": "23:26"
+    "czas_s": 403471.7,
+    "dzien": 336,
+    "godzina": "05:26"
    },
    "ile_gotowe": 0,
    "ile_razem": 3,
    "karta": "gospodarz",
-   "komunikat": "Gospodarz: Surowce poniżej celu: Plaster miodu 13/60, Jajko 1/60, Mięso Lox'a 5/20.",
+   "komunikat": "Gospodarz: Surowce poniżej celu: Plaster miodu 13/60 (+8 w ulach), Jajko 1/60 (+1 w kurniku do zebrania), Mięso Lox'a 5/20.",
    "rodzaj": "braki",
    "stan": "uwaga"
   },
@@ -104,12 +104,12 @@
    "co": "Ptyś jotuni",
    "gdzie": "przy portalu „królowa”",
    "gotowe_do": {
-    "czas_s": 405632.1,
+    "czas_s": 405631.7,
     "dzien": 338,
     "godzina": "00:38"
    },
    "gotowe_od": {
-    "czas_s": 404612.1,
+    "czas_s": 404611.7,
     "dzien": 337,
     "godzina": "04:14"
    },
@@ -124,14 +124,14 @@
    "co": "Galaretka królewska",
    "gdzie": "w kopalni przy portalu „mina”",
    "gotowe_do": {
-    "czas_s": 415772.1,
+    "czas_s": 415771.7,
     "dzien": 346,
     "godzina": "11:26"
    },
    "gotowe_od": {
-    "czas_s": 401972.1,
-    "dzien": 334,
-    "godzina": "23:26"
+    "czas_s": 403471.7,
+    "dzien": 336,
+    "godzina": "05:26"
    },
    "ile_gotowe": 3,
    "ile_razem": 9,
@@ -141,35 +141,15 @@
    "stan": "w_toku"
   },
   {
-   "co": "Galaretka królewska",
-   "gdzie": "w kopalni przy portalu „robocze”",
-   "gotowe_do": {
-    "czas_s": 413252.1,
-    "dzien": 344,
-    "godzina": "09:02"
-   },
-   "gotowe_od": {
-    "czas_s": 412652.1,
-    "dzien": 343,
-    "godzina": "21:02"
-   },
-   "ile_gotowe": 0,
-   "ile_razem": 2,
-   "karta": "straznik",
-   "komunikat": "Strażnik Grzybni: Galaretka królewska w kopalni „robocze”: 0/2 (ok. 0 szt.).",
-   "rodzaj": "odrastanie",
-   "stan": "w_toku"
-  },
-  {
    "co": "Zacier wina jęczmiennego: Ognioodporność",
    "gdzie": "w bazie",
    "gotowe_do": {
-    "czas_s": 404252.1,
+    "czas_s": 404251.7,
     "dzien": 336,
     "godzina": "21:02"
    },
    "gotowe_od": {
-    "czas_s": 404252.1,
+    "czas_s": 404251.7,
     "dzien": 336,
     "godzina": "21:02"
    },
@@ -184,12 +164,12 @@
    "co": "Brzeczka miodowa: Mniejszy Eitr",
    "gdzie": "w bazie",
    "gotowe_do": {
-    "czas_s": 404252.1,
+    "czas_s": 404251.7,
     "dzien": 336,
     "godzina": "21:02"
    },
    "gotowe_od": {
-    "czas_s": 404252.1,
+    "czas_s": 404251.7,
     "dzien": 336,
     "godzina": "21:02"
    },
@@ -204,12 +184,12 @@
    "co": "Brzeczka miodowa: Mocne uzdrowienie",
    "gdzie": "w bazie",
    "gotowe_do": {
-    "czas_s": 404252.1,
+    "czas_s": 404251.7,
     "dzien": 336,
     "godzina": "21:02"
    },
    "gotowe_od": {
-    "czas_s": 404252.1,
+    "czas_s": 404251.7,
     "dzien": 336,
     "godzina": "21:02"
    },
@@ -224,14 +204,14 @@
    "co": "Miód pitny mniejszego Eitru",
    "gdzie": "skrzynie",
    "gotowe_do": {
-    "czas_s": 401972.1,
-    "dzien": 334,
-    "godzina": "23:26"
+    "czas_s": 403471.7,
+    "dzien": 336,
+    "godzina": "05:26"
    },
    "gotowe_od": {
-    "czas_s": 401972.1,
-    "dzien": 334,
-    "godzina": "23:26"
+    "czas_s": 403471.7,
+    "dzien": 336,
+    "godzina": "05:26"
    },
    "ile_gotowe": 0,
    "ile_razem": 12,
@@ -244,34 +224,54 @@
    "co": "Miód pitny ciągłej kondycji",
    "gdzie": "skrzynie",
    "gotowe_do": {
-    "czas_s": 401972.1,
-    "dzien": 334,
-    "godzina": "23:26"
+    "czas_s": 403471.7,
+    "dzien": 336,
+    "godzina": "05:26"
    },
    "gotowe_od": {
-    "czas_s": 401972.1,
-    "dzien": 334,
-    "godzina": "23:26"
+    "czas_s": 403471.7,
+    "dzien": 336,
+    "godzina": "05:26"
    },
-   "ile_gotowe": 6,
+   "ile_gotowe": 4,
    "ile_razem": 12,
    "karta": "kucharz",
-   "komunikat": "Kucharz: Mało potionów: Miód pitny ciągłej kondycji 6/12.\nNastaw 1 brzeczkę (= 6 szt.): weź Nordycka Malina 10, Ptyś jotuni 10, Sok roślinny 10.",
+   "komunikat": "Kucharz: Mało potionów: Miód pitny ciągłej kondycji 4/12.\nNastaw 2 brzeczki (= 12 szt.): weź Nordycka Malina 20, Ptyś jotuni 20, Sok roślinny 20.",
    "rodzaj": "braki",
    "stan": "uwaga"
+  },
+  {
+   "co": "Sok roślinny",
+   "gdzie": "przy portalu „mina”",
+   "gotowe_do": {
+    "czas_s": 402658.0,
+    "dzien": 335,
+    "godzina": "13:09"
+   },
+   "gotowe_od": {
+    "czas_s": 402658.0,
+    "dzien": 335,
+    "godzina": "13:09"
+   },
+   "ile_gotowe": 30,
+   "ile_razem": 30,
+   "karta": "lowca",
+   "komunikat": "Łowca Mgieł: Odsysacze soków przy „mina”: ok. 30/30 Soku roślinnego.",
+   "rodzaj": "odsysacze",
+   "stan": "gotowe"
   },
   {
    "co": "Surowce",
    "gdzie": "skrzynie",
    "gotowe_do": {
-    "czas_s": 401972.1,
-    "dzien": 334,
-    "godzina": "23:26"
+    "czas_s": 403471.7,
+    "dzien": 336,
+    "godzina": "05:26"
    },
    "gotowe_od": {
-    "czas_s": 401972.1,
-    "dzien": 334,
-    "godzina": "23:26"
+    "czas_s": 403471.7,
+    "dzien": 336,
+    "godzina": "05:26"
    },
    "ile_gotowe": 0,
    "ile_razem": 1,
@@ -282,10 +282,10 @@
   }
  ],
  "zapis": {
-  "czas_s": 401972.1,
-  "dzien": 334,
-  "godzina": "23:26",
-  "nr": 291,
-  "zapisano": "2026-12-21T18:34:04+01:00"
+  "czas_s": 403471.7,
+  "dzien": 336,
+  "godzina": "05:26",
+  "nr": 292,
+  "zapisano": "2026-12-21T18:54:58+01:00"
  }
 }
